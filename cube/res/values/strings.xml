@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">启源魔方</string>
+    <string name="service_label">启源魔方 · AI控车与守护</string>
+    <string name="service_desc">用于 Q05 车机接管方向盘语音键实现 DeepSeek AI 全车语音控车（驾驶模式、空调内外循环、360全景、导航及第三方 App 操作），并在冷开机或休眠唤醒后自动恢复原车 3D 音效。</string>
+</resources>

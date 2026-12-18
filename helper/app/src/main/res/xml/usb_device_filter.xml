@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Standard Android Debug Bridge (ADB) USB interface: class=255 (Vendor), subclass=66 (0x42), protocol=1 -->
+    <usb-device
+        class="255"
+        subclass="66"
+        protocol="1" />
+</resources>

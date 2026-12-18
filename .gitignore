@@ -1,0 +1,46 @@
+# 构建产物与缓存
+build/
+**/build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+__pycache__/
+*.pyc
+
+# 本地环境与签名密钥（绝不入库）
+local.properties
+keystore/
+*.p12
+*.pfx
+*.jks
+*.keystore
+keystore.properties
+cube/dist/
+
+# 仅推送源码：二进制资源与成品不纳入版本库
+*.apk
+*.apk.idsig
+*.dex
+*.class
+*.jar
+*.so
+*.bin
+*.mp3
+*.wav
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.ico
+*.ttf
+*.otf
+helper/app/src/main/assets/*
+!helper/app/src/main/assets/.gitkeep
+
+# 日志与临时文件
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
