@@ -48,5 +48,9 @@ helper/
   app/src/test/java/com/qiyuanq05/helper/CoreEngineTest.kt
 ```
 
+## 参考数据
+
+`docs/reference/` 收录车机 VHAL 属性表、FD01 配置码解析、`getprop`/Binder 服务清单快照（已脱敏）及原车语音服务 Manifest 等基础参考数据，详见该目录内说明。
+
 ## 许可
 MIT License，详见 [LICENSE](LICENSE)。

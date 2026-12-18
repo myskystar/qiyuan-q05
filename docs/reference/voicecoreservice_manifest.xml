@@ -1,0 +1,200 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:sharedUserId="android.uid.system" android:versionCode="10004" android:versionName="S203_ICA_20250903" android:installLocation="1" android:compileSdkVersion="30" android:compileSdkVersionCodename="11" package="com.iflytek.autofly.voicecoreservice" platformBuildVersionCode="30" platformBuildVersionName="11">
+  <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="28"/>
+  <uses-permission android:name="com.iflytek.autofly.EventBus"/>
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+  <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+  <uses-permission android:name="android.permission.INTERNET"/>
+  <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+  <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+  <uses-permission android:name="android.permission.RESTART_PACKAGES"/>
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+  <uses-permission android:name="android.permission.VIBRATE"/>
+  <uses-permission android:name="android.permission.WAKE_LOCK"/>
+  <uses-permission android:name="com.android.launcher.permission.READ_SETTINGS"/>
+  <uses-permission android:name="android.permission.GET_TASKS"/>
+  <uses-permission android:name="android.permission.READ_OWNER_DATA"/>
+  <uses-permission android:name="android.permission.WRITE_OWNER_DATA"/>
+  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+  <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+  <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
+  <uses-permission android:name="android.permission.READ_LOGS"/>
+  <uses-permission android:name="android.permission.DISABLE_KEYGUARD"/>
+  <uses-permission android:name="android.permission.CHANGE_CONFIGURATION"/>
+  <uses-permission android:name="android.permission.MODIFY_PHONE_STATE"/>
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+  <uses-permission android:name="android.permission.BLUETOOTH"/>
+  <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+  <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+  <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+  <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+  <uses-permission android:name="android.permission.CAPTURE_AUDIO_HOTWORD"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+  <permission android:name="com.iflytek.autofly.EventBus" android:protectionLevel="0x00000003"/>
+  <uses-permission android:name="android.permission.READ_CONTACTS"/>
+  <uses-permission android:name="android.permission.WRITE_MEDIA_STORAGE"/>
+  <uses-permission android:name="android.permission.INJECT_EVENTS"/>
+  <application android:theme="@7F0D0001" android:label="@7F0C001C" android:icon="@7F060013" android:name="com.iflytek.autofly.AutoFlyApp" android:persistent="true" android:taskAffinity="com.iflytek.autofly.speechclient" android:allowBackup="false" android:vmSafeMode="true" android:supportsRtl="true" android:extractNativeLibs="false" android:usesCleartextTraffic="true" android:defaultToDeviceProtectedStorage="true" android:directBootAware="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory">
+    <meta-data android:name="CHANNEL_ID" android:value="10001"/>
+    <meta-data android:name="CHANNEL_NAME" android:value="VMFly"/>
+    <meta-data android:name="PRODUCT_NAME" android:value="&#27773;&#36710;&#35821;&#38899;&#21161;&#29702;"/>
+    <meta-data android:name="IFLYTEK_APPKEY" android:value="59b68cac"/>
+    <meta-data android:name="IFLYTEK_CHANNEL" android:value="AIUI2.0"/>
+    <activity android:theme="@7F0D0032" android:name="com.iflytek.autofly.ui.SettingsActivity" android:exported="true" android:launchMode="1" android:screenOrientation="0" android:configChanges="0x000000B0">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN"/>
+        <category android:name="android.intent.category.LAUNCHER"/>
+      </intent-filter>
+    </activity>
+    <activity android:theme="@7F0D0015" android:name="com.iflytek.autofly.ui.TipsFloatActivity" android:launchMode="3"/>
+    <activity android:theme="@7F0D0015" android:name="com.iflytek.autofly.ui.SpeakerFloatActivity" android:launchMode="3"/>
+    <activity android:theme="@7F0D0015" android:name="com.iflytek.autofly.ui.IChatFloatActivity" android:launchMode="3"/>
+    <activity android:theme="@7F0D0015" android:name="com.iflytek.autofly.ui.HelpFloatActivity" android:launchMode="3"/>
+    <activity android:theme="@7F0D0015" android:name="com.iflytek.autofly.ui.PersonNameFloatActivity" android:launchMode="3"/>
+    <activity android:theme="@7F0D0015" android:name="com.iflytek.autofly.ui.CommonRemindFloatActivity" android:launchMode="3">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.selfstudy.action"/>
+      </intent-filter>
+    </activity>
+    <service android:name="com.iflytek.autofly.AutoFlyService">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.AUTOFLY_SERVICE"/>
+        <action android:name="com.iflytek.autofly.VoiceKey"/>
+        <action android:name="com.iflytek.autofly.SwitchScene"/>
+        <action android:name="com.iflytek.autofly.message"/>
+        <action android:name="com.iflytek.autofly.SceneEngineMsg"/>
+      </intent-filter>
+    </service>
+    <service android:name="com.iflytek.autofly.StartSpeechClientService" android:enabled="true" android:exported="true">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.StartSpeechClientService"/>
+      </intent-filter>
+    </service>
+    <service android:name="com.iflytek.autofly.elf.PixieUpdateService">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.PIXIE_UPDATE"/>
+      </intent-filter>
+    </service>
+    <receiver android:name="com.iflytek.autofly.business.TimeOutBroadcastReceiver">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.business.timeout.request"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.iflytek.autofly.elf.PixieBroadcastReceiver">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.pixiechange"/>
+      </intent-filter>
+    </receiver>
+    <service android:name="com.iflytek.autofly.elf.PixieService" android:enabled="true" android:exported="true">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.pixie"/>
+      </intent-filter>
+    </service>
+    <service android:label="TtsService" android:name="com.iflytek.autofly.voicecoreservice.tts.TtsService" android:exported="true">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.TtsService"/>
+      </intent-filter>
+    </service>
+    <service android:label="SksService" android:name="com.iflytek.autofly.voicecoreservice.sks.SksService" android:exported="true">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.SksService"/>
+      </intent-filter>
+    </service>
+    <service android:label="RecService" android:name="com.iflytek.autofly.voicecoreservice.rec.RecService" android:exported="true">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.RecService"/>
+      </intent-filter>
+    </service>
+    <service android:name="com.iflytek.autofly.voicecoreservice.business.service.StatusService" android:exported="true">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.business.response"/>
+        <action android:name="com.iflytek.autofly.business.clearSession"/>
+      </intent-filter>
+    </service>
+    <service android:name="com.iflytek.autofly.voicecoreservice.business.service.VPAService" android:exported="true">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.VPAService"/>
+      </intent-filter>
+    </service>
+    <service android:name="com.iflytek.autofly.voicecoreservice.business.service.DictionaryService" android:exported="true">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.business.dictionary"/>
+      </intent-filter>
+    </service>
+    <service android:name="com.iflytek.inputmethod.library.SpeechRecordService" android:enabled="true" android:exported="true">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.recordservice"/>
+      </intent-filter>
+    </service>
+    <service android:name="com.iflytek.autofly.voicecoreservice.ExternalMvwService" android:exported="true">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.ExternalMvwService.send"/>
+      </intent-filter>
+    </service>
+    <service android:name="com.iflytek.autofly.voicecoreservice.sr.SrService" android:exported="true">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.SrService"/>
+      </intent-filter>
+    </service>
+    <receiver android:name="com.iflytek.autofly.voicecoreservice.WakeupBroadcastReceiver">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.WAKEUP_PROPERTY"/>
+        <action android:name="android.intent.autofly.UPDATING"/>
+        <action android:name="android.intent.autofly.UPDATE_FAIL"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.iflytek.autofly.voicecoreservice.VoiceRecognizeBroadcastReceiver">
+      <intent-filter android:priority="1000">
+        <action android:name="com.iflytek.autofly.voice.recognize.request"/>
+        <action android:name="android.intent.action.ACTION_SHUTDOWN_HU"/>
+        <action android:name="android.intent.action.ACTION_BOOT_HU"/>
+        <action android:name="android.intent.action.SCREEN_ON"/>
+        <action android:name="android.intent.action.SCREEN_OFF"/>
+      </intent-filter>
+    </receiver>
+    <receiver android:name="com.iflytek.autofly.voicecoreservice.NetworkMonitorReceiver">
+      <intent-filter>
+        <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+      </intent-filter>
+    </receiver>
+    <service android:name="com.iflytek.autofly.voicecoreservice.eventbus.EventBusService" android:permission="com.iflytek.autofly.EventBus">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.EVENTBUS"/>
+      </intent-filter>
+    </service>
+    <service android:name="com.iflytek.autofly.voicecoreservice.SpeechClientService" android:enabled="true" android:exported="true">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.voicecoreservice.SpeechClientService"/>
+      </intent-filter>
+    </service>
+    <provider android:name="com.iflytek.autofly.voicecoreservice.speaker.Speakerprovider" android:exported="true" android:authorities="com.autofly.speakerprovider"/>
+    <provider android:name="com.iflytek.autofly.voicecoreservice.ttsprovider.TtsTextProvider" android:exported="true" android:authorities="com.autofly.TtsTextProvider"/>
+    <service android:name="com.iflytek.autofly.autospark.service.SparkStatusService" android:enabled="true" android:exported="true">
+      <intent-filter>
+        <action android:name="com.iflytek.auto.speechclient.sdk.spark.SparkStatusService"/>
+      </intent-filter>
+    </service>
+    <service android:name="com.iflytek.autofly.flyadapter.StartUpService" android:exported="true">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.flyadapter.STARTUP"/>
+      </intent-filter>
+    </service>
+    <receiver android:name="com.iflytek.autofly.flyadapter.RecordStateBroadcastReceive">
+      <intent-filter>
+        <action android:name="com.iflytek.autofly.intent.action.PHONE_STATE"/>
+        <action android:name="android.intent.action.VIDEO_PHONE_STATE"/>
+        <action android:name="com.tencent.wechat.record.state.START"/>
+        <action android:name="com.tencent.wechat.record.state.STOP"/>
+      </intent-filter>
+    </receiver>
+    <service android:name="com.iflytek.autofly.access.service.AccessibilityServices" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+      <intent-filter>
+        <action android:name="android.accessibilityservice.AccessibilityService"/>
+      </intent-filter>
+      <meta-data android:name="android.accessibilityservice" android:resource="@7F0F0000"/>
+    </service>
+    <service android:name="com.iflytek.autofly.access.service.AccessManagerService" android:exported="true"/>
+  </application>
+</manifest>

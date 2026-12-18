@@ -1,0 +1,2200 @@
+[Build.BRAND]: [MTK]
+
+[DvrHeightEndState]: [-109]
+
+[android.car.hvac.demo]: [true]
+
+[bgw.current3gband]: [0]
+
+[boot.car_service_created]: [1]
+
+[bt.profiles.avrcp.multiPlayer.enable]: [0]
+
+[ca.automap.mute.state]: [1]
+
+[camera.disable_zsl_mode]: [1]
+
+[dalvik.vm.appimageformat]: [lz4]
+
+[dalvik.vm.dex2oat-Xms]: [64m]
+
+[dalvik.vm.dex2oat-Xmx]: [512m]
+
+[dalvik.vm.dex2oat-minidebuginfo]: [true]
+
+[dalvik.vm.dex2oat-threads]: []
+
+[dalvik.vm.dexopt.secondary]: [true]
+
+[dalvik.vm.heapgrowthlimit]: [384m]
+
+[dalvik.vm.heapmaxfree]: [8m]
+
+[dalvik.vm.heapminfree]: [512k]
+
+[dalvik.vm.heapsize]: [512m]
+
+[dalvik.vm.heapstartsize]: [8m]
+
+[dalvik.vm.heaptargetutilization]: [0.75]
+
+[dalvik.vm.image-dex2oat-Xms]: [64m]
+
+[dalvik.vm.image-dex2oat-Xmx]: [64m]
+
+[dalvik.vm.isa.arm.features]: [default]
+
+[dalvik.vm.isa.arm.variant]: [cortex-a53]
+
+[dalvik.vm.isa.arm64.features]: [default]
+
+[dalvik.vm.isa.arm64.variant]: [cortex-a53]
+
+[dalvik.vm.lockprof.threshold]: [500]
+
+[dalvik.vm.mtk-stack-trace-file]: [/data/anr/mtk_traces.txt]
+
+[dalvik.vm.stack-trace-dir]: [/data/anr]
+
+[dalvik.vm.usejit]: [true]
+
+[dalvik.vm.usejitprofiles]: [true]
+
+[debug.atrace.tags.enableflags]: [0]
+
+[debug.force_rtl]: [0]
+
+[debug.sf.disable_backpressure]: [1]
+
+[dev.bootcomplete]: [1]
+
+[drm.service.enabled]: [true]
+
+[fmas.spkr_2ch]: [35,25]
+
+[fmas.spkr_6ch]: [35,20,110]
+
+[fmas.spkr_angles]: [10]
+
+[fmas.spkr_sgain]: [0]
+
+[fmradio.driver.enable]: [0]
+
+[gsm.version.ril-impl]: [android reference-ril 1.0]
+
+[hwservicemanager.ready]: [true]
+
+[init.svc.adasService]: [running]
+
+[init.svc.adbd]: [running]
+
+[init.svc.aee-reinit]: [stopped]
+
+[init.svc.aee_aed]: [running]
+
+[init.svc.aee_aed64]: [running]
+
+[init.svc.aee_aedv]: [running]
+
+[init.svc.aee_aedv64]: [running]
+
+[init.svc.agpsd]: [running]
+
+[init.svc.audioserver]: [running]
+
+[init.svc.bluetooth-1-0]: [running]
+
+[init.svc.bootanim]: [stopped]
+
+[init.svc.bootlogoupdater]: [stopped]
+
+[init.svc.broadcastradio-hal2]: [running]
+
+[init.svc.camerahalserver]: [running]
+
+[init.svc.cameraserver]: [running]
+
+[init.svc.camiddlewared]: [running]
+
+[init.svc.canetworkd]: [running]
+
+[init.svc.capowerd]: [running]
+
+[init.svc.caspmserver]: [running]
+
+[init.svc.catboxd]: [running]
+
+[init.svc.ccci3_mdinit]: [stopped]
+
+[init.svc.ccci_mdinit]: [running]
+
+[init.svc.com.android.car.procfsinspector]: [running]
+
+[init.svc.console]: [running]
+
+[init.svc.dfps-1-0]: [running]
+
+[init.svc.drm]: [running]
+
+[init.svc.emdlogger1]: [running]
+
+[init.svc.emsvr_user]: [running]
+
+[init.svc.eryalink]: [running]
+
+[init.svc.evsserver]: [running]
+
+[init.svc.fuelgauged]: [running]
+
+[init.svc.fuelgauged_nvram]: [stopped]
+
+[init.svc.gatekeeperd]: [running]
+
+[init.svc.ged_srv]: [running]
+
+[init.svc.gnss_service]: [running]
+
+[init.svc.health-hal-2-0]: [running]
+
+[init.svc.hidl_memory]: [running]
+
+[init.svc.hostapd]: [stopped]
+
+[init.svc.hwservicemanager]: [running]
+
+[init.svc.incidentd]: [running]
+
+[init.svc.init_ca_extra_sh]: [stopped]
+
+[init.svc.installd]: [running]
+
+[init.svc.keystore]: [running]
+
+[init.svc.lbs_dbg]: [running]
+
+[init.svc.lbs_hidl_service]: [running]
+
+[init.svc.light-hal-2-0]: [running]
+
+[init.svc.lmkd]: [running]
+
+[init.svc.logd]: [running]
+
+[init.svc.logd-reinit]: [stopped]
+
+[init.svc.media]: [running]
+
+[init.svc.mediacodec]: [running]
+
+[init.svc.mediadrm]: [running]
+
+[init.svc.mediaextractor]: [running]
+
+[init.svc.mediametrics]: [running]
+
+[init.svc.mms-1-1]: [running]
+
+[init.svc.mnld]: [running]
+
+[init.svc.mobile_log_d]: [running]
+
+[init.svc.mtkcodecservice-1-1]: [running]
+
+[init.svc.mtktelephonyservice]: [running]
+
+[init.svc.nationtspd]: [running]
+
+[init.svc.netd]: [running]
+
+[init.svc.netdagent]: [running]
+
+[init.svc.netdiag]: [running]
+
+[init.svc.netlink_monitor]: [running]
+
+[init.svc.networkmanager]: [running]
+
+[init.svc.nvram-hidl-1-1]: [running]
+
+[init.svc.nvram_daemon]: [stopped]
+
+[init.svc.perfprofd]: [running]
+
+[init.svc.power-hal-2-0]: [running]
+
+[init.svc.redis-server]: [running]
+
+[init.svc.sensors-hal-1-0]: [running]
+
+[init.svc.servicemanager]: [running]
+
+[init.svc.sn]: [stopped]
+
+[init.svc.statsd]: [running]
+
+[init.svc.storaged]: [running]
+
+[init.svc.surfaceflinger]: [running]
+
+[init.svc.thermal]: [running]
+
+[init.svc.thermal_manager]: [stopped]
+
+[init.svc.thermald]: [running]
+
+[init.svc.thermalloadalgod]: [running]
+
+[init.svc.thermalservice]: [running]
+
+[init.svc.tombstoned]: [running]
+
+[init.svc.ueventd]: [running]
+
+[init.svc.update_engine]: [running]
+
+[init.svc.update_verifier_nonencrypted]: [stopped]
+
+[init.svc.usbd]: [stopped]
+
+[init.svc.vecenteksd]: [running]
+
+[init.svc.vecentekseservice]: [running]
+
+[init.svc.vendor.audio-hal-4-0]: [running]
+
+[init.svc.vendor.audiocontrol-hal-1.0]: [running]
+
+[init.svc.vendor.bip]: [running]
+
+[init.svc.vendor.boot-hal-1-0]: [running]
+
+[init.svc.vendor.cas-hal-1-0]: [running]
+
+[init.svc.vendor.ccci3_fsd]: [stopped]
+
+[init.svc.vendor.ccci_fsd]: [running]
+
+[init.svc.vendor.ccci_rpcd]: [running]
+
+[init.svc.vendor.configstore-hal]: [running]
+
+[init.svc.vendor.drm-clearkey-hal-1-1]: [running]
+
+[init.svc.vendor.drm-hal-1-0]: [running]
+
+[init.svc.vendor.epdg_wod]: [stopped]
+
+[init.svc.vendor.evs-hal]: [running]
+
+[init.svc.vendor.gatekeeper-1-0]: [running]
+
+[init.svc.vendor.gralloc-2-0]: [running]
+
+[init.svc.vendor.gsm0710muxd]: [running]
+
+[init.svc.vendor.hwcomposer-2-1]: [running]
+
+[init.svc.vendor.keymaster-3-0]: [running]
+
+[init.svc.vendor.memtrack-hal-1-0]: [running]
+
+[init.svc.vendor.ril-daemon-mtk]: [running]
+
+[init.svc.vendor.stp_dump]: [running]
+
+[init.svc.vendor.thermal-hal-1-0]: [running]
+
+[init.svc.vendor.usb-hal-1-1]: [running]
+
+[init.svc.vendor.vehicle-hal-2.0]: [running]
+
+[init.svc.vendor.vibrator-1-0]: [running]
+
+[init.svc.vendor.wifi_hal_legacy]: [running]
+
+[init.svc.vndservicemanager]: [running]
+
+[init.svc.vold]: [running]
+
+[init.svc.volte_imsm_93]: [running]
+
+[init.svc.wificond]: [running]
+
+[init.svc.wlan_assistant]: [running]
+
+[init.svc.wmt_launcher]: [running]
+
+[init.svc.wmt_loader]: [stopped]
+
+[init.svc.zygote]: [running]
+
+[init.svc.zygote_secondary]: [running]
+
+[keyguard.no_require_sim]: [true]
+
+[log.tag.WifiHAL]: [D]
+
+[log.tag.stats_log]: [I]
+
+[logd.logpersistd.enable]: [true]
+
+[media.aac_51_output_enabled]: [true]
+
+[mediatek.wlan.chip]: [CONSYS_MT6771]
+
+[mediatek.wlan.ctia]: [0]
+
+[mediatek.wlan.module.postfix]: [_consys_mt6771]
+
+[mtk.eccci.c2k]: [enabled]
+
+[net.bt.name]: [Android]
+
+[net.qtaguid_enabled]: [1]
+
+[net.tcp.default_init_rwnd]: [60]
+
+[persist.bluetooth.enablenewavrcp]: [false]
+
+[persist.evs.gtest.open]: [false]
+
+[persist.evs.ldw.switch]: [0]
+
+[persist.evs.log.type]: [NEW]
+
+[persist.evs.park.num.open]: [1]
+
+[persist.evs.switch.allSpeedAvm]: [1]
+
+[persist.evs.switch.dvrAdasWatermark]: [1]
+
+[persist.evs.switch.guideLine]: [1]
+
+[persist.evs.switch.radarTrigger]: [1]
+
+[persist.evs.switch.radarsoundSwitch]: [0]
+
+[persist.evs.switch.rampVisionAssist]: [1]
+
+[persist.evs.switch.topViewAuto]: [1]
+
+[persist.evs.switch.turnLightTrigger]: [1]
+
+[persist.evs.theme.type]: [dark]
+
+[persist.evs.vehiclelucency.switch]: [0]
+
+[persist.evs.version.avm]: [S203ICA1PHEV_3.2.0_20230428_20251017-16:58:51_3e08aad1]
+
+[persist.evs.version.avm.lib]: [V.1.12.3_S203P.HAT.1.0.9.20240715]
+
+[persist.evs.version.server]: [S203ICA1PHEV_2.2.0_20210914_20251017-16:58:51_3e08aad1]
+
+[persist.iflytek.fgService]: [cmd]
+
+[persist.log.tag]: [D]
+
+[persist.log.tag.AT]: [I]
+
+[persist.log.tag.AdnRecord]: [I]
+
+[persist.log.tag.AdnRecordCache]: [I]
+
+[persist.log.tag.AdnRecordLoader]: [I]
+
+[persist.log.tag.AirplaneHandler]: [I]
+
+[persist.log.tag.AutoRegSmsFwk]: [I]
+
+[persist.log.tag.C2K_AT]: [I]
+
+[persist.log.tag.C2K_ATConfig]: [I]
+
+[persist.log.tag.C2K_RIL-DATA]: [I]
+
+[persist.log.tag.C2K_RILC]: [I]
+
+[persist.log.tag.CapaSwitch]: [I]
+
+[persist.log.tag.CdmaMoSms]: [I]
+
+[persist.log.tag.CdmaMtSms]: [I]
+
+[persist.log.tag.ConSmsFwkExt]: [I]
+
+[persist.log.tag.CountryDetector]: [I]
+
+[persist.log.tag.DC-1]: [I]
+
+[persist.log.tag.DC-2]: [I]
+
+[persist.log.tag.DCT]: [I]
+
+[persist.log.tag.DSSelector]: [I]
+
+[persist.log.tag.DSSelectorOP01]: [I]
+
+[persist.log.tag.DSSelectorOP02]: [I]
+
+[persist.log.tag.DSSelectorOP09]: [I]
+
+[persist.log.tag.DSSelectorOP18]: [I]
+
+[persist.log.tag.DSSelectorOm]: [I]
+
+[persist.log.tag.DSSelectorUtil]: [I]
+
+[persist.log.tag.DataDispatcher]: [I]
+
+[persist.log.tag.DataOnlySmsFwk]: [I]
+
+[persist.log.tag.DcFcMgr]: [I]
+
+[persist.log.tag.DupSmsFilterExt]: [I]
+
+[persist.log.tag.ECCCallHelper]: [I]
+
+[persist.log.tag.ECCNumUtils]: [I]
+
+[persist.log.tag.ECCRetryHandler]: [I]
+
+[persist.log.tag.ECCRuleHandler]: [I]
+
+[persist.log.tag.ECCSwitchPhone]: [I]
+
+[persist.log.tag.ExternalSimMgr]: [I]
+
+[persist.log.tag.GbaApp]: [I]
+
+[persist.log.tag.GbaBsfProcedure]: [I]
+
+[persist.log.tag.GbaBsfResponse]: [I]
+
+[persist.log.tag.GbaDebugParam]: [I]
+
+[persist.log.tag.GbaService]: [I]
+
+[persist.log.tag.GsmCallTkrHlpr]: [I]
+
+[persist.log.tag.GsmCdmaConn]: [I]
+
+[persist.log.tag.GsmCdmaPhone]: [I]
+
+[persist.log.tag.GsmConnection]: [I]
+
+[persist.log.tag.GsmMmiCode]: [I]
+
+[persist.log.tag.IMSRILRequest]: [I]
+
+[persist.log.tag.IMS_RILA]: [I]
+
+[persist.log.tag.IccCardProxy]: [I]
+
+[persist.log.tag.IccPhoneBookIM]: [I]
+
+[persist.log.tag.IccProvider]: [I]
+
+[persist.log.tag.ImsApp]: [I]
+
+[persist.log.tag.ImsBaseCommands]: [I]
+
+[persist.log.tag.ImsCall]: [I]
+
+[persist.log.tag.ImsCallProfile]: [I]
+
+[persist.log.tag.ImsCallSession]: [I]
+
+[persist.log.tag.ImsEcbm]: [I]
+
+[persist.log.tag.ImsEcbmProxy]: [I]
+
+[persist.log.tag.ImsManager]: [I]
+
+[persist.log.tag.ImsPhone]: [I]
+
+[persist.log.tag.ImsPhoneBase]: [I]
+
+[persist.log.tag.ImsPhoneCall]: [I]
+
+[persist.log.tag.ImsService]: [I]
+
+[persist.log.tag.ImsUt]: [I]
+
+[persist.log.tag.ImsUtService]: [I]
+
+[persist.log.tag.ImsVTProvider]: [I]
+
+[persist.log.tag.IsimFileHandler]: [I]
+
+[persist.log.tag.IsimRecords]: [I]
+
+[persist.log.tag.LIBC2K_RIL]: [I]
+
+[persist.log.tag.MGsmSMSDisp]: [I]
+
+[persist.log.tag.MSimSmsIStatus]: [I]
+
+[persist.log.tag.MSmsStorageMtr]: [I]
+
+[persist.log.tag.MSmsUsageMtr]: [I]
+
+[persist.log.tag.MTKSST]: [D]
+
+[persist.log.tag.MtkAdnRecord]: [I]
+
+[persist.log.tag.MtkConSmsFwk]: [I]
+
+[persist.log.tag.MtkCsimFH]: [I]
+
+[persist.log.tag.MtkDCT]: [I]
+
+[persist.log.tag.MtkDupSmsFilter]: [I]
+
+[persist.log.tag.MtkEmbmsAdaptor]: [I]
+
+[persist.log.tag.MtkFactory]: [I]
+
+[persist.log.tag.MtkGsmCdmaConn]: [I]
+
+[persist.log.tag.MtkIccCardProxy]: [I]
+
+[persist.log.tag.MtkIccPHBIM]: [I]
+
+[persist.log.tag.MtkIccProvider]: [I]
+
+[persist.log.tag.MtkIccSmsIntMgr]: [I]
+
+[persist.log.tag.MtkImsManager]: [I]
+
+[persist.log.tag.MtkImsService]: [I]
+
+[persist.log.tag.MtkIsimFH]: [I]
+
+[persist.log.tag.MtkPhoneNotifr]: [I]
+
+[persist.log.tag.MtkPhoneNumberUtils]: [I]
+
+[persist.log.tag.MtkPhoneSwitcher]: [D]
+
+[persist.log.tag.MtkRecordLoader]: [I]
+
+[persist.log.tag.MtkRetryManager]: [I]
+
+[persist.log.tag.MtkRuimFH]: [I]
+
+[persist.log.tag.MtkSIMFH]: [I]
+
+[persist.log.tag.MtkSIMRecords]: [I]
+
+[persist.log.tag.MtkSmsCbHeader]: [I]
+
+[persist.log.tag.MtkSmsManager]: [I]
+
+[persist.log.tag.MtkSmsMessage]: [I]
+
+[persist.log.tag.MtkSpnOverride]: [I]
+
+[persist.log.tag.MtkSubCtrl]: [I]
+
+[persist.log.tag.MtkUiccCard]: [I]
+
+[persist.log.tag.MtkUiccCardApp]: [I]
+
+[persist.log.tag.MtkUiccCtrl]: [I]
+
+[persist.log.tag.MtkUsimFH]: [I]
+
+[persist.log.tag.Mtk_RIL_ImsSms]: [I]
+
+[persist.log.tag.NetAgentService]: [I]
+
+[persist.log.tag.NetLnkEventHdlr]: [I]
+
+[persist.log.tag.NetworkPolicy]: [I]
+
+[persist.log.tag.NetworkStats]: [I]
+
+[persist.log.tag.OperatorUtils]: [I]
+
+[persist.log.tag.Phone]: [I]
+
+[persist.log.tag.PhoneFactory]: [I]
+
+[persist.log.tag.ProxyController]: [I]
+
+[persist.log.tag.RFX]: [I]
+
+[persist.log.tag.RIL]: [I]
+
+[persist.log.tag.RIL-CC]: [I]
+
+[persist.log.tag.RIL-DATA]: [I]
+
+[persist.log.tag.RIL-Fusion]: [I]
+
+[persist.log.tag.RIL-Netlink]: [I]
+
+[persist.log.tag.RIL-OEM]: [I]
+
+[persist.log.tag.RIL-PHB]: [I]
+
+[persist.log.tag.RIL-Parcel]: [I]
+
+[persist.log.tag.RIL-RP]: [I]
+
+[persist.log.tag.RIL-SIM]: [I]
+
+[persist.log.tag.RIL-SMS]: [I]
+
+[persist.log.tag.RIL-SS]: [I]
+
+[persist.log.tag.RIL-SocListen]: [I]
+
+[persist.log.tag.RIL-Socket]: [I]
+
+[persist.log.tag.RILC]: [I]
+
+[persist.log.tag.RILC-MTK]: [I]
+
+[persist.log.tag.RILC-OP]: [I]
+
+[persist.log.tag.RILC-RP]: [I]
+
+[persist.log.tag.RILD]: [I]
+
+[persist.log.tag.RILMD2-SS]: [I]
+
+[persist.log.tag.RILMUXD]: [I]
+
+[persist.log.tag.RIL_Mux]: [I]
+
+[persist.log.tag.RIL_UIM_SOCKET]: [I]
+
+[persist.log.tag.RP_DAC]: [I]
+
+[persist.log.tag.RP_DC]: [I]
+
+[persist.log.tag.RP_IMS]: [I]
+
+[persist.log.tag.RTC_DAC]: [I]
+
+[persist.log.tag.RadioManager]: [I]
+
+[persist.log.tag.RetryManager]: [I]
+
+[persist.log.tag.RfxAction]: [I]
+
+[persist.log.tag.RfxChannelMgr]: [I]
+
+[persist.log.tag.RfxCloneMgr]: [I]
+
+[persist.log.tag.RfxContFactory]: [I]
+
+[persist.log.tag.RfxController]: [I]
+
+[persist.log.tag.RfxDT]: [I]
+
+[persist.log.tag.RfxDebugInfo]: [I]
+
+[persist.log.tag.RfxDefDestUtils]: [I]
+
+[persist.log.tag.RfxDisThread]: [I]
+
+[persist.log.tag.RfxFragEnc]: [I]
+
+[persist.log.tag.RfxHandlerMgr]: [I]
+
+[persist.log.tag.RfxIdToMsgId]: [I]
+
+[persist.log.tag.RfxIdToStr]: [I]
+
+[persist.log.tag.RfxMainThread]: [I]
+
+[persist.log.tag.RfxMclDisThread]: [I]
+
+[persist.log.tag.RfxMclMessenger]: [I]
+
+[persist.log.tag.RfxMclStatusMgr]: [I]
+
+[persist.log.tag.RfxMessage]: [I]
+
+[persist.log.tag.RfxObject]: [I]
+
+[persist.log.tag.RfxOpUtils]: [I]
+
+[persist.log.tag.RfxRilAdapter]: [I]
+
+[persist.log.tag.RfxRilUtils]: [I]
+
+[persist.log.tag.RfxRoot]: [I]
+
+[persist.log.tag.RfxSM]: [I]
+
+[persist.log.tag.RfxSocketSM]: [I]
+
+[persist.log.tag.RfxStatusMgr]: [I]
+
+[persist.log.tag.RfxTimer]: [I]
+
+[persist.log.tag.RfxTransUtils]: [I]
+
+[persist.log.tag.RilClient]: [I]
+
+[persist.log.tag.RilMalClient]: [I]
+
+[persist.log.tag.RilOemClient]: [I]
+
+[persist.log.tag.RilOpProxy]: [I]
+
+[persist.log.tag.RmcCapa]: [I]
+
+[persist.log.tag.RmcCdmaSimRequest]: [I]
+
+[persist.log.tag.RmcCdmaSimUrc]: [I]
+
+[persist.log.tag.RmcCommSimOpReq]: [I]
+
+[persist.log.tag.RmcCommSimReq]: [I]
+
+[persist.log.tag.RmcCommSimUrc]: [I]
+
+[persist.log.tag.RmcDcCommon]: [I]
+
+[persist.log.tag.RmcDcDefault]: [I]
+
+[persist.log.tag.RmcDcPdnManager]: [I]
+
+[persist.log.tag.RmcDcReqHandler]: [I]
+
+[persist.log.tag.RmcDcUtility]: [I]
+
+[persist.log.tag.RmcEccNumberUrcHandler]: [D]
+
+[persist.log.tag.RmcEmbmsReq]: [I]
+
+[persist.log.tag.RmcEmbmsUrc]: [I]
+
+[persist.log.tag.RmcGsmSimRequest]: [I]
+
+[persist.log.tag.RmcGsmSimUrc]: [I]
+
+[persist.log.tag.RmcImsCtlReqHdl]: [I]
+
+[persist.log.tag.RmcImsCtlUrcHdl]: [I]
+
+[persist.log.tag.RmcNwHdlr]: [D]
+
+[persist.log.tag.RmcNwRTReqHdlr]: [D]
+
+[persist.log.tag.RmcNwReqHdlr]: [D]
+
+[persist.log.tag.RmcOemHandler]: [I]
+
+[persist.log.tag.RmcOpRadioReq]: [I]
+
+[persist.log.tag.RmcPhbReq]: [I]
+
+[persist.log.tag.RmcPhbUrc]: [I]
+
+[persist.log.tag.RmcRadioReq]: [I]
+
+[persist.log.tag.RmcRatSwHdlr]: [D]
+
+[persist.log.tag.RmcWp]: [I]
+
+[persist.log.tag.RpAudioControl]: [I]
+
+[persist.log.tag.RpCallControl]: [I]
+
+[persist.log.tag.RpCdmaOemCtrl]: [I]
+
+[persist.log.tag.RpCdmaRadioCtrl]: [I]
+
+[persist.log.tag.RpFOUtils]: [I]
+
+[persist.log.tag.RpMDCtrl]: [I]
+
+[persist.log.tag.RpMalController]: [I]
+
+[persist.log.tag.RpModemMessage]: [I]
+
+[persist.log.tag.RpPhbController]: [I]
+
+[persist.log.tag.RpRadioCtrl]: [I]
+
+[persist.log.tag.RpRadioMessage]: [I]
+
+[persist.log.tag.RpRilClientCtrl]: [I]
+
+[persist.log.tag.RpSimController]: [I]
+
+[persist.log.tag.RpSsController]: [I]
+
+[persist.log.tag.RtcCapa]: [I]
+
+[persist.log.tag.RtcCommSimCtrl]: [I]
+
+[persist.log.tag.RtcDC]: [I]
+
+[persist.log.tag.RtcEccNumberController]: [D]
+
+[persist.log.tag.RtcEmbmsAt]: [I]
+
+[persist.log.tag.RtcEmbmsUtil]: [I]
+
+[persist.log.tag.RtcIms]: [I]
+
+[persist.log.tag.RtcImsConference]: [I]
+
+[persist.log.tag.RtcImsDialog]: [I]
+
+[persist.log.tag.RtcModeCont]: [I]
+
+[persist.log.tag.RtcNwCtrl]: [I]
+
+[persist.log.tag.RtcPhb]: [I]
+
+[persist.log.tag.RtcRadioCont]: [I]
+
+[persist.log.tag.RtcRatSwCtrl]: [D]
+
+[persist.log.tag.RtcWp]: [I]
+
+[persist.log.tag.SIMRecords]: [I]
+
+[persist.log.tag.SSDecisonMaker]: [I]
+
+[persist.log.tag.SimSwitchOP01]: [I]
+
+[persist.log.tag.SimSwitchOP02]: [I]
+
+[persist.log.tag.SimSwitchOP18]: [I]
+
+[persist.log.tag.SimservType]: [I]
+
+[persist.log.tag.SimservsTest]: [I]
+
+[persist.log.tag.SlotQueueEntry]: [I]
+
+[persist.log.tag.SmsPlusCode]: [I]
+
+[persist.log.tag.SpnOverride]: [I]
+
+[persist.log.tag.SresResponse]: [I]
+
+[persist.log.tag.SuppMsgMgr]: [I]
+
+[persist.log.tag.SuppSrvConfig]: [I]
+
+[persist.log.tag.TeleConfCtrler]: [I]
+
+[persist.log.tag.TeleConnService]: [I]
+
+[persist.log.tag.TelephonyConf]: [I]
+
+[persist.log.tag.TelephonyConn]: [I]
+
+[persist.log.tag.UiccCard]: [I]
+
+[persist.log.tag.UiccController]: [I]
+
+[persist.log.tag.VT]: [I]
+
+[persist.log.tag.VsimAdaptor]: [I]
+
+[persist.log.tag.WORLDMODE]: [I]
+
+[persist.log.tag.WfoApp]: [I]
+
+[persist.logd.size]: [16m]
+
+[persist.meta.dumpdata]: [0]
+
+[persist.mtk.aee.filter]: [0]
+
+[persist.radio.default.sim]: [0]
+
+[persist.radio.dsss.sim.disable]: [2]
+
+[persist.radio.erlvt.on]: [1]
+
+[persist.radio.lte.chip]: [0]
+
+[persist.radio.mobile.data]: [0,0]
+
+[persist.radio.multisim.config]: [ss]
+
+[persist.radio.reset_on_switch]: [false]
+
+[persist.record.switch]: [0]
+
+[persist.ril.client.num]: [0]
+
+[persist.service.acm.enable]: [0]
+
+[persist.spm.debug]: [0]
+
+[persist.sys.asc.did]: [[REDACTED]]
+
+[persist.sys.asc.pushId]: [[REDACTED]]
+
+[persist.sys.asc.token]: [[REDACTED]]
+
+[persist.sys.asc.uid]: [[REDACTED]]
+
+[persist.sys.autofly.web.domain]: [api.iflytekauto.cn]
+
+[persist.sys.chat.enter]: [0]
+
+[persist.sys.country]: []
+
+[persist.sys.dalvik.vm.lib.2]: [libart.so]
+
+[persist.sys.disable_rescue]: [true]
+
+[persist.sys.displayinset.top]: [0]
+
+[persist.sys.fg.pkg]: [com.chinatsp.tfactoryapp]
+
+[persist.sys.hw.vecentekse]: [0]
+
+[persist.sys.hw.vecentsessionkey]: [2]
+
+[persist.sys.ipo.bt]: [1]
+
+[persist.sys.ipo.gps]: [1]
+
+[persist.sys.ipo.softAp]: [1]
+
+[persist.sys.ipo.wifi]: [1]
+
+[persist.sys.is.account.package]: [com.iflytek.autofly.accountcenter]
+
+[persist.sys.language]: []
+
+[persist.sys.locale]: [zh-CN]
+
+[persist.sys.localevar]: []
+
+[persist.sys.loginTime]: [1793679186235]
+
+[persist.sys.navi.did]: [[REDACTED]]
+
+[persist.sys.navi.openid]: [[REDACTED]]
+
+[persist.sys.navi.openkey]: [[REDACTED]]
+
+[persist.sys.navi.pushId]: [[REDACTED]]
+
+[persist.sys.navi.seed]: [[REDACTED]]
+
+[persist.sys.navi.token]: [[REDACTED]]
+
+[persist.sys.navi.uid]: [[REDACTED]]
+
+[persist.sys.navi.uuid]: [[REDACTED]]
+
+[persist.sys.navi.vin]: [[REDACTED]]
+
+[persist.sys.sale.area]: [1]
+
+[persist.sys.sr.state]: [false]
+
+[persist.sys.timezone]: [Asia/Shanghai]
+
+[persist.sys.tokenExpireTm]: [[REDACTED]]
+
+[persist.sys.usb.config]: [adb]
+
+[persist.sys.webview.vmsize]: [147551200]
+
+[persist.vendor.aee.db.count]: [12]
+
+[persist.vendor.aee.fatal_db.count]: [8]
+
+[persist.vendor.aeev.core.direct]: [enable]
+
+[persist.vendor.aeev.core.dump]: [enable]
+
+[persist.vendor.aeev.db.count]: [12]
+
+[persist.vendor.aeev.fatal_db.count]: [8]
+
+[persist.vendor.apn.db.regenerate]: [false]
+
+[persist.vendor.atm.mdmode]: [normal]
+
+[persist.vendor.car.level]: [21]
+
+[persist.vendor.car.offline_00_31]: [001266d1ab3b8b9341965102000000000000000000001180001e0d1920339102]
+
+[persist.vendor.car.offline_32_63]: [43c000000c000000a000738d3c6f4507dc118002b3ebffffb003708200000015]
+
+[persist.vendor.connsys.chipid]: [0x6771]
+
+[persist.vendor.connsys.coredump.mode]: [2]
+
+[persist.vendor.connsys.dynamic.dump]: [0]
+
+[persist.vendor.connsys.patch.version]: [20220121172053a]
+
+[persist.vendor.duraspeed.app.on]: [1]
+
+[persist.vendor.duraspeed.support]: [1]
+
+[persist.vendor.hwc.offset_external1]: [0,0]
+
+[persist.vendor.hwc.offset_external2]: [0,0]
+
+[persist.vendor.hwc.offset_external3]: [0,0]
+
+[persist.vendor.log.tel_log_ctrl]: [1]
+
+[persist.vendor.mdlog.flush_log_ratio]: [66311]
+
+[persist.vendor.mdlog1.config]: [0]
+
+[persist.vendor.mtk.aee.mode]: [3]
+
+[persist.vendor.mtk.aeev.mode]: [3]
+
+[persist.vendor.mtk.camera.log_level]: [2]
+
+[persist.vendor.radio.c_capability_slot]: [1]
+
+[persist.vendor.radio.data.iccid]: [[REDACTED]]
+
+[persist.vendor.radio.fd.counter]: [150]
+
+[persist.vendor.radio.fd.off.counter]: [50]
+
+[persist.vendor.radio.fd.off.r8.counter]: [50]
+
+[persist.vendor.radio.fd.r8.counter]: [150]
+
+[persist.vendor.radio.flashless.fsm]: [0]
+
+[persist.vendor.radio.flashless.fsm_cst]: [0]
+
+[persist.vendor.radio.flashless.fsm_rw]: [0]
+
+[persist.vendor.radio.msimmode]: [ss]
+
+[persist.vendor.radio.mtk_data_type]: [0]
+
+[persist.vendor.radio.mtk_dsbp_support]: [1]
+
+[persist.vendor.radio.mtk_ps2_rat]: [L/W/G]
+
+[persist.vendor.radio.mtk_ps3_rat]: [G]
+
+[persist.vendor.radio.raf1]: [225786]
+
+[persist.vendor.radio.simswitch]: [1]
+
+[persist.vendor.radio.smart.data.switch]: [1]
+
+[persist.vendor.radio.wfc_state]: [0]
+
+[persist.vendor.sim.actived]: [1]
+
+[persist.vendor.vilte_support]: [0]
+
+[persist.vendor.viwifi_support]: [0]
+
+[persist.vendor.vzw_device_type]: [0]
+
+[persist.wlan.netid]: [0]
+
+[persist.wt.first.workable.activity]: [com.iflytek.autofly.launcher.recommend.RecommendMainActivity]
+
+[persist.wt.monitor.zygote.process]: [netd,surfaceflinger,servicemanager,system_server]
+
+[pm.dexopt.ab-ota]: [speed-profile]
+
+[pm.dexopt.bg-dexopt]: [speed-profile]
+
+[pm.dexopt.boot]: [verify]
+
+[pm.dexopt.first-boot]: [quicken]
+
+[pm.dexopt.inactive]: [verify]
+
+[pm.dexopt.install]: [speed-profile]
+
+[pm.dexopt.priv-apps-oob]: [false]
+
+[pm.dexopt.priv-apps-oob-list]: [ALL]
+
+[pm.dexopt.shared]: [speed]
+
+[ril.read.imsi]: [1]
+
+[rild.mark_switchuser]: [0]
+
+[rild.socket.status1]: [0]
+
+[rild.socket.status2]: [0]
+
+[ro.actionable_compatible_property.enabled]: [false]
+
+[ro.allow.mock.location]: [0]
+
+[ro.art.hiddenapi.warning]: [1]
+
+[ro.audio.silent]: [0]
+
+[ro.audio.usb.period_us]: [16000]
+
+[ro.autofly.vn]: [1.0.0404.001]
+
+[ro.autofly.vncode]: [20230404]
+
+[ro.avm.record]: [1]
+
+[ro.base_build]: [noah]
+
+[ro.baseband]: [unknown]
+
+[ro.bionic.ld.warning]: [1]
+
+[ro.board.platform]: [mt6771]
+
+[ro.boot.atm]: [disabled]
+
+[ro.boot.bootreason]: [reboot]
+
+[ro.boot.dtbo_idx]: [0]
+
+[ro.boot.flash.locked]: [1]
+
+[ro.boot.hardware]: [mt8666]
+
+[ro.boot.meta_log_disable]: [0]
+
+[ro.boot.mode]: [normal]
+
+[ro.boot.opt_c2k_lte_mode]: [2]
+
+[ro.boot.opt_c2k_support]: [1]
+
+[ro.boot.opt_eccci_c2k]: [1]
+
+[ro.boot.opt_lte_support]: [1]
+
+[ro.boot.opt_md1_support]: [12]
+
+[ro.boot.opt_md3_support]: [0]
+
+[ro.boot.opt_ps1_rat]: [C/Lf/Lt/W/T/G]
+
+[ro.boot.opt_using_default]: [1]
+
+[ro.boot.selinux]: [permissive]
+
+[ro.boot.serialno]: [[REDACTED]]
+
+[ro.boot.slot]: [b]
+
+[ro.boot.slot_suffix]: [_b]
+
+[ro.boot.verifiedbootstate]: [green]
+
+[ro.boot.veritymode]: [enforcing]
+
+[ro.bootimage.build.date]: [Fri Oct 17 16:37:11 CST 2025]
+
+[ro.bootimage.build.date.utc]: [1760690231]
+
+[ro.bootimage.build.fingerprint]: [alps/changan_car/spm8666p1_64_car:9/M8.24/174:userdebug/test-keys]
+
+[ro.bootloader]: [unknown]
+
+[ro.bootmode]: [normal]
+
+[ro.boottime.adasService]: [5082715999]
+
+[ro.boottime.adbd]: [5063478999]
+
+[ro.boottime.aee-reinit]: [13266956538]
+
+[ro.boottime.aee_aed]: [3799438076]
+
+[ro.boottime.aee_aed64]: [3800464614]
+
+[ro.boottime.aee_aedv]: [3801620307]
+
+[ro.boottime.aee_aedv64]: [3802822153]
+
+[ro.boottime.agpsd]: [5109937230]
+
+[ro.boottime.audioserver]: [4348141460]
+
+[ro.boottime.bluetooth-1-0]: [4313105230]
+
+[ro.boottime.bootanim]: [6532444768]
+
+[ro.boottime.bootlogoupdater]: [4349316614]
+
+[ro.boottime.broadcastradio-hal2]: [4314415076]
+
+[ro.boottime.camerahalserver]: [5102757307]
+
+[ro.boottime.cameraserver]: [5077596614]
+
+[ro.boottime.camiddlewared]: [4308322691]
+
+[ro.boottime.canetworkd]: [5123809845]
+
+[ro.boottime.capowerd]: [4307149922]
+
+[ro.boottime.caspmserver]: [4917942461]
+
+[ro.boottime.catboxd]: [5122687922]
+
+[ro.boottime.ccci3_mdinit]: [4366568691]
+
+[ro.boottime.ccci_mdinit]: [4365558922]
+
+[ro.boottime.com.android.car.procfsinspector]: [4350902537]
+
+[ro.boottime.console]: [5031172307]
+
+[ro.boottime.dfps-1-0]: [4341604614]
+
+[ro.boottime.drm]: [5079413537]
+
+[ro.boottime.emdlogger1]: [6602234153]
+
+[ro.boottime.emsvr_user]: [5066022461]
+
+[ro.boottime.eryalink]: [5083913845]
+
+[ro.boottime.evsserver]: [4921055153]
+
+[ro.boottime.fuelgauged]: [4361559922]
+
+[ro.boottime.fuelgauged_nvram]: [5104097999]
+
+[ro.boottime.gatekeeperd]: [5117420307]
+
+[ro.boottime.ged_srv]: [13273491999]
+
+[ro.boottime.gnss_service]: [4342947460]
+
+[ro.boottime.health-hal-2-0]: [4330417307]
+
+[ro.boottime.hidl_memory]: [4305930614]
+
+[ro.boottime.hostapd]: [20629052000]
+
+[ro.boottime.hwservicemanager]: [3743965153]
+
+[ro.boottime.incidentd]: [5081493384]
+
+[ro.boottime.init]: [797]
+
+[ro.boottime.init.cold_boot_wait]: [373]
+
+[ro.boottime.init.mount_all.default]: [2030]
+
+[ro.boottime.init.selinux]: [85]
+
+[ro.boottime.init_ca_extra_sh]: [13277774615]
+
+[ro.boottime.installd]: [5086756845]
+
+[ro.boottime.keystore]: [5088150999]
+
+[ro.boottime.lbs_dbg]: [5075091922]
+
+[ro.boottime.lbs_hidl_service]: [4340412768]
+
+[ro.boottime.light-hal-2-0]: [4331971922]
+
+[ro.boottime.lmkd]: [4357805307]
+
+[ro.boottime.logd]: [3740798922]
+
+[ro.boottime.logd-reinit]: [4286957922]
+
+[ro.boottime.media]: [5093386845]
+
+[ro.boottime.mediacodec]: [5100563537]
+
+[ro.boottime.mediadrm]: [5089511307]
+
+[ro.boottime.mediaextractor]: [5091070922]
+
+[ro.boottime.mediametrics]: [5092271230]
+
+[ro.boottime.mms-1-1]: [5114417076]
+
+[ro.boottime.mnld]: [5072986922]
+
+[ro.boottime.mobile_log_d]: [5094524922]
+
+[ro.boottime.mtkcodecservice-1-1]: [4344042384]
+
+[ro.boottime.mtktelephonyservice]: [7679546384]
+
+[ro.boottime.nationtspd]: [5125434076]
+
+[ro.boottime.netd]: [4275991922]
+
+[ro.boottime.netdagent]: [5130677614]
+
+[ro.boottime.netdiag]: [5095633384]
+
+[ro.boottime.netlink_monitor]: [5118621076]
+
+[ro.boottime.networkmanager]: [5111435999]
+
+[ro.boottime.nvram-hidl-1-1]: [4345593768]
+
+[ro.boottime.nvram_daemon]: [5112898614]
+
+[ro.boottime.perfprofd]: [5120127691]
+
+[ro.boottime.power-hal-2-0]: [4346702230]
+
+[ro.boottime.redis-server]: [5069626614]
+
+[ro.boottime.sensors-hal-1-0]: [5101612384]
+
+[ro.boottime.servicemanager]: [3742313614]
+
+[ro.boottime.sn]: [5121305845]
+
+[ro.boottime.statsd]: [5096711153]
+
+[ro.boottime.storaged]: [5098061461]
+
+[ro.boottime.surfaceflinger]: [4358923384]
+
+[ro.boottime.thermal]: [5106358922]
+
+[ro.boottime.thermal_manager]: [5107558768]
+
+[ro.boottime.thermald]: [5085362461]
+
+[ro.boottime.thermalloadalgod]: [5108766230]
+
+[ro.boottime.thermalservice]: [4360377845]
+
+[ro.boottime.tombstoned]: [5126539845]
+
+[ro.boottime.ueventd]: [1262589460]
+
+[ro.boottime.update_engine]: [5127939999]
+
+[ro.boottime.update_verifier_nonencrypted]: [4259328768]
+
+[ro.boottime.usbd]: [5129129999]
+
+[ro.boottime.vecenteksd]: [4352367922]
+
+[ro.boottime.vecentekseservice]: [4353666845]
+
+[ro.boottime.vendor.audio-hal-4-0]: [4309477307]
+
+[ro.boottime.vendor.audiocontrol-hal-1.0]: [4310753614]
+
+[ro.boottime.vendor.bip]: [6599598307]
+
+[ro.boottime.vendor.boot-hal-1-0]: [3854733999]
+
+[ro.boottime.vendor.cas-hal-1-0]: [4315632230]
+
+[ro.boottime.vendor.ccci3_fsd]: [4364192845]
+
+[ro.boottime.vendor.ccci_fsd]: [4363050153]
+
+[ro.boottime.vendor.ccci_rpcd]: [4368195384]
+
+[ro.boottime.vendor.configstore-hal]: [4324390460]
+
+[ro.boottime.vendor.drm-clearkey-hal-1-1]: [4326442922]
+
+[ro.boottime.vendor.drm-hal-1-0]: [4325431076]
+
+[ro.boottime.vendor.evs-hal]: [4304167922]
+
+[ro.boottime.vendor.gatekeeper-1-0]: [4327695307]
+
+[ro.boottime.vendor.gralloc-2-0]: [3798466614]
+
+[ro.boottime.vendor.gsm0710muxd]: [6605679691]
+
+[ro.boottime.vendor.hwcomposer-2-1]: [4329236307]
+
+[ro.boottime.vendor.keymaster-3-0]: [3855731537]
+
+[ro.boottime.vendor.memtrack-hal-1-0]: [4333226460]
+
+[ro.boottime.vendor.ril-daemon-mtk]: [7682029461]
+
+[ro.boottime.vendor.stp_dump]: [5068261999]
+
+[ro.boottime.vendor.thermal-hal-1-0]: [4334633999]
+
+[ro.boottime.vendor.usb-hal-1-1]: [4335861768]
+
+[ro.boottime.vendor.vehicle-hal-2.0]: [4311909307]
+
+[ro.boottime.vendor.vibrator-1-0]: [4337671230]
+
+[ro.boottime.vendor.wifi_hal_legacy]: [4338893614]
+
+[ro.boottime.vndservicemanager]: [3745603614]
+
+[ro.boottime.vold]: [3857115768]
+
+[ro.boottime.volte_imsm_93]: [6604319922]
+
+[ro.boottime.wificond]: [5099270461]
+
+[ro.boottime.wlan_assistant]: [5115608845]
+
+[ro.boottime.wmt_launcher]: [4356253460]
+
+[ro.boottime.wmt_loader]: [4355092614]
+
+[ro.boottime.zygote]: [4277123922]
+
+[ro.boottime.zygote_secondary]: [4278221845]
+
+[ro.build.ab_update]: [true]
+
+[ro.build.characteristics]: [carcorder]
+
+[ro.build.date]: [Fri Oct 17 16:37:11 CST 2025]
+
+[ro.build.date.utc]: [1760690231]
+
+[ro.build.description]: [changan_car-userdebug 9 M8.24 174 test-keys]
+
+[ro.build.display.id]: [SWC.6148.DS203ICA1P3]
+
+[ro.build.fingerprint]: [alps/changan_car/spm8666p1_64_car:9/M8.24/174:userdebug/test-keys]
+
+[ro.build.flavor]: [changan_car-userdebug]
+
+[ro.build.host]: [ubuntu20040611]
+
+[ro.build.id]: [M8.24]
+
+[ro.build.manufacturer]: [CHANGAN]
+
+[ro.build.product]: [spm8666p1_64_car]
+
+[ro.build.system_root_image]: [true]
+
+[ro.build.tags]: [test-keys]
+
+[ro.build.type]: [userdebug]
+
+[ro.build.user]: [[REDACTED]]
+
+[ro.build.version.all_codenames]: [REL]
+
+[ro.build.version.base_os]: []
+
+[ro.build.version.codename]: [REL]
+
+[ro.build.version.incremental]: [174]
+
+[ro.build.version.min_supported_target_sdk]: [17]
+
+[ro.build.version.preview_sdk]: [0]
+
+[ro.build.version.release]: [9]
+
+[ro.build.version.sdk]: [28]
+
+[ro.build.version.security_patch]: [2020-09-05]
+
+[ro.ca.default_ime]: [com.tinnove.inputmethod.pinyin]
+
+[ro.ca.default_launcher]: [com.tinnove.inputmethod.pinyin.PinyinIME]
+
+[ro.ca.dynamic_control_volume]: [true]
+
+[ro.ca.enable_optimize_boot]: [6]
+
+[ro.ca.safeupdate]: [1]
+
+[ro.ca.support_mulit_recorder]: [true]
+
+[ro.ca.support_processconfig]: [true]
+
+[ro.ca.support_smooth_volume]: [600]
+
+[ro.ca.use_dsp_beep_effect]: [true]
+
+[ro.ca.vehicle.hardpart]: [NATIVE]
+
+[ro.ca.vehicle.type]: [S203ICA1_PHEV]
+
+[ro.camera.sound.forced]: [0]
+
+[ro.carrier]: [unknown]
+
+[ro.changan.zip.completed]: [1]
+
+[ro.com.android.mobiledata]: [true]
+
+[ro.com.google.clientidbase.gmm]: [android-mtk]
+
+[ro.config.alarm_alert]: [Alarm_Classic.ogg]
+
+[ro.config.notification_sound]: [OnTheHunt.ogg]
+
+[ro.config.ringtone]: [Ring_Synth_04.ogg]
+
+[ro.control_privapp_permissions]: [log]
+
+[ro.cp_system_other_odex]: [1]
+
+[ro.crypto.state]: [unencrypted]
+
+[ro.crypto.volume.filenames_mode]: [aes-256-cts]
+
+[ro.dalvik.vm.native.bridge]: [0]
+
+[ro.debuggable]: [1]
+
+[ro.device_owner]: [false]
+
+[ro.email_support_ucs2]: [0]
+
+[ro.frp.pst]: [/dev/block/platform/bootdevice/by-name/frp]
+
+[ro.hardware]: [mt8666]
+
+[ro.have_aacencode_feature]: [1]
+
+[ro.kernel.zio]: [38,108,105,16]
+
+[ro.ksc5601_write]: [0]
+
+[ro.lmk.critical]: [0]
+
+[ro.lmk.critical_upgrade]: [false]
+
+[ro.lmk.downgrade_pressure]: [100]
+
+[ro.lmk.kill_heaviest_task]: [true]
+
+[ro.lmk.low]: [800]
+
+[ro.lmk.medium]: [600]
+
+[ro.lmk.upgrade_pressure]: [100]
+
+[ro.logd.kernel]: [false]
+
+[ro.logd.size]: [4M]
+
+[ro.logd.size.stats]: [64K]
+
+[ro.mediatek.chip_ver]: [S01]
+
+[ro.mediatek.md]: [native]
+
+[ro.mediatek.platform]: [MT6771]
+
+[ro.mediatek.version.branch]: [alps-mp-p0.mp13.tc32sp]
+
+[ro.mediatek.version.release]: [alps-mp-p0.mp13.tc32sp-V1.73_pvetec.p0mp13.spm8666p1.64_P20]
+
+[ro.mediatek.wlan.p2p]: [1]
+
+[ro.mediatek.wlan.wsc]: [1]
+
+[ro.mount.fs]: [EXT4]
+
+[ro.mtk_bt_support]: [1]
+
+[ro.mtk_default_ime]: [com.baidu.input]
+
+[ro.mtk_deinterlace_support]: [1]
+
+[ro.mtk_perf_fast_start_win]: [1]
+
+[ro.mtk_perf_response_time]: [1]
+
+[ro.mtk_perf_simple_start_win]: [1]
+
+[ro.mtk_pow_perf_support]: [1]
+
+[ro.mtk_tetheringipv6_support]: [1]
+
+[ro.mtk_wfd_sink_support]: [1]
+
+[ro.mtk_wfd_sink_uibc_support]: [1]
+
+[ro.odm.bootanimation.name]: [bootanim]
+
+[ro.odm.bootanimation.time]: [2]
+
+[ro.odm.shutdownanimation.name]: [bootanim]
+
+[ro.odm.shutdownanimation.time]: [2]
+
+[ro.odm.welcomeactivity.class]: [com.incall.activity.WelcomeActivity]
+
+[ro.odm.welcomeactivity.package]: [com.incall.welscreen]
+
+[ro.oem_unlock_supported]: [1]
+
+[ro.opengles.version]: [196610]
+
+[ro.persistent_properties.ready]: [true]
+
+[ro.product.board]: [spm8666p1_64_car]
+
+[ro.product.brand]: [alps]
+
+[ro.product.cpu.abi]: [arm64-v8a]
+
+[ro.product.cpu.abilist]: [arm64-v8a,armeabi-v7a,armeabi]
+
+[ro.product.cpu.abilist32]: [armeabi-v7a,armeabi]
+
+[ro.product.cpu.abilist64]: [arm64-v8a]
+
+[ro.product.device]: [spm8666p1_64_car]
+
+[ro.product.first_api_level]: [26]
+
+[ro.product.locale]: [zh-CN]
+
+[ro.product.locale.language]: [zh]
+
+[ro.product.locale.region]: [CN]
+
+[ro.product.manufacturer]: [alps]
+
+[ro.product.model]: [spm8666p1_64_car]
+
+[ro.product.name]: [changan_car]
+
+[ro.product.vendor.brand]: [alps]
+
+[ro.product.vendor.device]: [spm8666p1_64_car]
+
+[ro.product.vendor.manufacturer]: [alps]
+
+[ro.product.vendor.model]: [spm8666p1_64_car]
+
+[ro.product.vendor.name]: [changan_car]
+
+[ro.property_service.version]: [2]
+
+[ro.revision]: [0]
+
+[ro.runtime.firstboot]: [1796705743803]
+
+[ro.secure]: [1]
+
+[ro.serialno]: [[REDACTED]]
+
+[ro.sf.hwrotation]: [0]
+
+[ro.sf.lcd_density]: [160]
+
+[ro.sf.orientation_external1]: [0]
+
+[ro.sf.orientation_external2]: [0]
+
+[ro.sf.orientation_external3]: [0]
+
+[ro.sys.sdcardfs]: [1]
+
+[ro.sys.usb.bicr]: [no]
+
+[ro.sys.usb.charging.only]: [yes]
+
+[ro.sys.usb.mtp.whql.enable]: [0]
+
+[ro.sys.usb.storage.type]: [mtp]
+
+[ro.telephony.default_network]: [10,10]
+
+[ro.telephony.sim.count]: [2]
+
+[ro.treble.enabled]: [true]
+
+[ro.ussd_ksc5601]: [0]
+
+[ro.vendor.aee.enforcing]: [no]
+
+[ro.vendor.ap_info_monitor]: [0]
+
+[ro.vendor.build.date]: [Fri Oct 17 16:37:11 CST 2025]
+
+[ro.vendor.build.date.utc]: [1760690231]
+
+[ro.vendor.build.fingerprint]: [alps/changan_car/spm8666p1_64_car:9/M8.24/174:userdebug/test-keys]
+
+[ro.vendor.build.security_patch]: [2020-09-05]
+
+[ro.vendor.camera3.zsl.default]: [140]
+
+[ro.vendor.have_aee_feature]: [1]
+
+[ro.vendor.md_apps.load_date]: [2021/08/05 20:24:51 GMT +08:00]
+
+[ro.vendor.md_apps.load_gencfg]: [GEN93_USER]
+
+[ro.vendor.md_apps.load_type]: [user]
+
+[ro.vendor.md_apps.load_verno]: [MOLY.LR12A.R2.MP.V150.1.P2]
+
+[ro.vendor.md_apps.support]: [1]
+
+[ro.vendor.md_auto_setup_ims]: [1]
+
+[ro.vendor.md_log_memdump_wait]: [15]
+
+[ro.vendor.md_mims_support]: [2]
+
+[ro.vendor.md_prop_ver]: [1]
+
+[ro.vendor.mediatek.platform]: [MT6771]
+
+[ro.vendor.mediatek.version.branch]: [alps-mp-p0.mp13.tc32sp]
+
+[ro.vendor.mediatek.version.release]: [alps-mp-p0.mp13.tc32sp-V1.73_pvetec.p0mp13.spm8666p1.64_P20]
+
+[ro.vendor.mtk_agps_app]: [1]
+
+[ro.vendor.mtk_audio_alac_support]: [1]
+
+[ro.vendor.mtk_audio_ape_support]: [1]
+
+[ro.vendor.mtk_audio_tuning_tool_ver]: [V2.2]
+
+[ro.vendor.mtk_bg_power_saving_support]: [1]
+
+[ro.vendor.mtk_bg_power_saving_ui]: [1]
+
+[ro.vendor.mtk_c2k_support]: [1]
+
+[ro.vendor.mtk_cam_lomo_support]: [1]
+
+[ro.vendor.mtk_camera_app_version]: [3]
+
+[ro.vendor.mtk_config_max_dram_size]: [0x800000000]
+
+[ro.vendor.mtk_data_config]: [1]
+
+[ro.vendor.mtk_dhcpv6c_wifi]: [1]
+
+[ro.vendor.mtk_embms_support]: [1]
+
+[ro.vendor.mtk_emmc_support]: [1]
+
+[ro.vendor.mtk_exchange_support]: [1]
+
+[ro.vendor.mtk_external_sim_only_slots]: [0]
+
+[ro.vendor.mtk_f2fs_enable]: [0]
+
+[ro.vendor.mtk_fd_support]: [1]
+
+[ro.vendor.mtk_flv_playback_support]: [1]
+
+[ro.vendor.mtk_gps_support]: [1]
+
+[ro.vendor.mtk_log_hide_gps]: [0]
+
+[ro.vendor.mtk_md_world_mode_support]: [1]
+
+[ro.vendor.mtk_modem_monitor_support]: [1]
+
+[ro.vendor.mtk_oma_drm_support]: [1]
+
+[ro.vendor.mtk_omacp_support]: [1]
+
+[ro.vendor.mtk_pq_color_mode]: [1]
+
+[ro.vendor.mtk_protocol1_rat_config]: [C/Lf/Lt/W/T/G]
+
+[ro.vendor.mtk_ril_mode]: [c6m_1rild]
+
+[ro.vendor.mtk_rild_read_imsi]: [1]
+
+[ro.vendor.mtk_send_rr_support]: [1]
+
+[ro.vendor.mtk_single_bin_modem_support]: [1]
+
+[ro.vendor.mtk_slow_motion_support]: [1]
+
+[ro.vendor.mtk_support_mp2_playback]: [1]
+
+[ro.vendor.mtk_wappush_support]: [1]
+
+[ro.vendor.mtk_wfd_sink_support]: [1]
+
+[ro.vendor.mtk_wfd_sink_uibc_support]: [1]
+
+[ro.vendor.mtk_wfd_support]: [1]
+
+[ro.vendor.mtk_widevine_drm_l3_support]: [1]
+
+[ro.vendor.mtk_wmv_playback_support]: [1]
+
+[ro.vendor.mtk_world_phone_policy]: [0]
+
+[ro.vendor.mtk_zsdhdr_support]: [1]
+
+[ro.vendor.num_md_protocol]: [2]
+
+[ro.vendor.product.cpu.abilist]: [arm64-v8a,armeabi-v7a,armeabi]
+
+[ro.vendor.product.cpu.abilist32]: [armeabi-v7a,armeabi]
+
+[ro.vendor.product.cpu.abilist64]: [arm64-v8a]
+
+[ro.vendor.rc]: [/vendor/etc/init/hw/]
+
+[ro.vendor.sim_me_lock_mode]: [0]
+
+[ro.vendor.sim_refresh_reset_by_modem]: [1]
+
+[ro.vendor.wfd.dummy.enable]: [1]
+
+[ro.vendor.wfd.iframesize.level]: [0]
+
+[ro.vendor.wlan.gen]: [gen3]
+
+[ro.vndk.version]: [28]
+
+[ro.wifi.channels]: []
+
+[ro.wt.PROJECT_CONFIG_KEY]: [基础版]
+
+[ro.wt.PROJECT_NAME_CONFIG]: [S203ICA1_PHEV]
+
+[ro.wt.compiler.date]: [202510171629]
+
+[ro.wt.external.version]: [WT1.0.1]
+
+[ro.wt.mini.version]: [6148]
+
+[ro.wt.platform.version]: []
+
+[ro.wt.project.name]: [S203ICA1_PHEV]
+
+[ro.zygote]: [zygote64_32]
+
+[ro.zygote.preload.enable]: [0]
+
+[security.perf_harden]: [1]
+
+[selinux.restorecon_recursive]: [/data/misc_ce/0]
+
+[service.avm.enable]: [1]
+
+[service.bootanim.exit]: [1]
+
+[service.instantcam.running]: [1]
+
+[service.sf.present_timestamp]: [1]
+
+[share.bt.source.always.default]: [1]
+
+[start.blacklight.display]: [0]
+
+[sys.app.media_count]: [1]
+
+[sys.boot.eid.report]: [1]
+
+[sys.boot.reason]: [reboot]
+
+[sys.boot_completed]: [1]
+
+[sys.evs.open.crash]: [0]
+
+[sys.gear.r]: [0]
+
+[sys.hu.screen]: [1]
+
+[sys.hu.status]: [boot-done]
+
+[sys.imageuploadservice.uploadTag0]: [1]
+
+[sys.imageuploadservice.uploadTag1]: [1]
+
+[sys.ipo.disable]: [0]
+
+[sys.ipo.disable.usb]: [0]
+
+[sys.ipo.pwrdncap]: [2]
+
+[sys.logbootcomplete]: [1]
+
+[sys.mcu.shakehands.status]: [1]
+
+[sys.mcu.upgrade.status]: [0]
+
+[sys.oem_unlock_allowed]: [0]
+
+[sys.pms.init]: [boot_completed]
+
+[sys.powerctl]: []
+
+[sys.pvetec.firstboot]: [0]
+
+[sys.request.screen]: [1]
+
+[sys.retaildemo.enabled]: [0]
+
+[sys.sysctl.extra_free_kbytes]: [16200]
+
+[sys.usb.config]: [adb]
+
+[sys.usb.configfs]: [1]
+
+[sys.usb.controller]: [musb-hdrc]
+
+[sys.usb.ffs.aio_compat]: [1]
+
+[sys.usb.ffs.ready]: [1]
+
+[sys.usb.state]: [adb]
+
+[sys.user.0.ce_available]: [true]
+
+[sys.wifitracing.started]: [1]
+
+[system.ca.tbox.ecall.status]: [0]
+
+[system.ca.vehicle.model]: [21]
+
+[system.evs.mem.switch]: [1]
+
+[system.evs.showstate]: [0]
+
+[system.evs.switch.ipShowAvm]: [0]
+
+[telephony.lteOnCdmaDevice]: [1]
+
+[tombstoned.max_tombstone_count]: [50]
+
+[vendor.MB.oldpath]: [/resources/]
+
+[vendor.MB.prdebug]: [1]
+
+[vendor.MB.prepare]: [0]
+
+[vendor.MB.realpath]: [/resources/mtklog/mobilelog/APLog_2026_1208_125545__353/]
+
+[vendor.MB.running]: [1]
+
+[vendor.MB.sublog]: [0x0000D981]
+
+[vendor.audiohal.speech.shm_init]: [1]
+
+[vendor.camera.mdp.cz.enable]: [1]
+
+[vendor.camera.mdp.dre.enable]: [1]
+
+[vendor.cdma.operator.sid]: [0]
+
+[vendor.connsys.driver.ready]: [yes]
+
+[vendor.connsys.formeta.ready]: [yes]
+
+[vendor.debug.camB]: [LiteCameraDevice]
+
+[vendor.debug.camera.log]: [0]
+
+[vendor.debug.mtk.aee.status]: [free]
+
+[vendor.debug.mtk.aee.status64]: [free]
+
+[vendor.debug.mtk.aeev.status]: [free]
+
+[vendor.debug.mtk.aeev.status64]: [free]
+
+[vendor.debug.sf.hwc_pid]: [448]
+
+[vendor.debug.sf.latch_unsignaled]: [1]
+
+[vendor.ethernet.tethering]: [0]
+
+[vendor.gps.clock.type]: [20]
+
+[vendor.gps.gps.version]: [0x6771]
+
+[vendor.gsm.gcf.testmode]: [0]
+
+[vendor.gsm.project.baseband]: [PVETEC_P0MP13_SPM8666P1_64(LWCTG_TB_A1V1_CUSTOM)]
+
+[vendor.gsm.ril.ct3g]: [0]
+
+[vendor.gsm.ril.eboot]: [0]
+
+[vendor.gsm.ril.fulluicctype]: [USIM]
+
+[vendor.gsm.ril.uicc.mccmnc]: [46013]
+
+[vendor.gsm.ril.uicctype]: [USIM]
+
+[vendor.gsm.serial]: [[REDACTED]]
+
+[vendor.gsm.sim.retry.pin1]: [3]
+
+[vendor.gsm.sim.retry.pin2]: [3]
+
+[vendor.gsm.sim.retry.puk1]: [10]
+
+[vendor.gsm.sim.retry.puk2]: [10]
+
+[vendor.gsm.sim.ril.phbready]: [true]
+
+[vendor.gsm.sim.ril.testsim]: [0]
+
+[vendor.gsm.sim.slot.lock.card.valid]: [0]
+
+[vendor.gsm.sim.slot.lock.policy]: [0]
+
+[vendor.gsm.sim.slot.lock.service.capability]: [0]
+
+[vendor.gsm.sim.slot.lock.state]: [1]
+
+[vendor.mdl.EE.done]: []
+
+[vendor.mdl.EE.folder]: []
+
+[vendor.mdl.run.folder]: []
+
+[vendor.mdlogger.Running]: [0]
+
+[vendor.mdlogger.log2sd.path]: [internal_sd]
+
+[vendor.media.wfd.portrait]: [0]
+
+[vendor.media.wfd.video-format]: [5]
+
+[vendor.mtk.atci.boot_completed]: [1]
+
+[vendor.mtk.md1.status]: [ready]
+
+[vendor.mtk.vdec.waitkeyframeforplay]: [1]
+
+[vendor.mtklog.netlog.Running]: [0]
+
+[vendor.net.perf.internal.cpu.core]: [4,4,0,0]
+
+[vendor.net.perf.internal.cpu.freq]: [-1,-1,-1,-1]
+
+[vendor.net.perf.internal.rps]: [0f]
+
+[vendor.net.perf.rps.default]: [0f]
+
+[vendor.net.perf.tether.cpu.core]: [4,4,0,0]
+
+[vendor.net.perf.tether.cpu.freq]: [1183000,1638000,0,0]
+
+[vendor.net.perf.tether.rps]: [0f]
+
+[vendor.pullmdlog]: []
+
+[vendor.ril.active.md]: [12]
+
+[vendor.ril.apc.support]: [1]
+
+[vendor.ril.cdma.3g.dualact]: [0]
+
+[vendor.ril.cdma.card.type.1]: []
+
+[vendor.ril.cdma.ecclist]: []
+
+[vendor.ril.data.gsm_imsi0]: [[REDACTED]]
+
+[vendor.ril.data.gsm_mcc_mnc0]: [46013]
+
+[vendor.ril.data.gsm_spn0]: [00434D4343FFFFFFFFFFFFFFFFFFFFFFFF]
+
+[vendor.ril.ecclist]: [112,-1;911,-1]
+
+[vendor.ril.fd.mode]: [1]
+
+[vendor.ril.iccid.sim1]: [[REDACTED]]
+
+[vendor.ril.ipo.radiooff]: [0]
+
+[vendor.ril.mtk]: [1]
+
+[vendor.ril.mux.ee.md1]: [0]
+
+[vendor.ril.mux.report.case]: [0]
+
+[vendor.ril.muxreport.run]: [0]
+
+[vendor.ril.nw.signalstrength.lte.1]: [-81,5]
+
+[vendor.ril.nw.worldmode.activemode]: [1]
+
+[vendor.ril.nw.worldmode.keep_3g_mode]: [0]
+
+[vendor.ril.simswitch.no_reset_support]: [1]
+
+[vendor.ril.simswitch.tpluswsupport]: [1]
+
+[vendor.ril.uim.subscriberid.1]: []
+
+[vendor.rild.libargs]: [-d /dev/ttyC0]
+
+[vendor.rild.libpath]: [mtk-ril.so]
+
+[vendor.service.nvram_init]: [Ready]
+
+[vendor.sys.boot.reason]: [0]
+
+[vendor.tbox.redis]: [1]
+
+[vendor.thermal.manager.data]: [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1 0]
+
+[vendor.thermal.manager.data.perf]: [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+
+[vendor.usb.acm_cnt]: [0]
+
+[vendor.usb.acm_enable]: [0]
+
+[vendor.usb.acm_port0]: []
+
+[vendor.usb.acm_port1]: []
+
+[vendor.usb.controller]: [musb-hdrc]
+
+[vendor.usb.ffs.ready]: [1]
+
+[vendor.usb.pid]: [0x201C]
+
+[vendor.usb.vid]: [0x0E8D]
+
+[vold.has_adoptable]: [1]
+
+[vold.has_quota]: [1]
+
+[vold.has_reserved]: [1]
+
+[vold.post_fs_data_done]: [1]
+
+[wifi.direct.interface]: [p2p0]
+
+[wifi.interface]: [wlan0]
+
+[wifi.tethering.interface]: [ap0]
+
+[wlan.driver.status]: [unloaded]
+
+[wlan.wfd.security.image]: [1]
+
+__ADB_HELPER_DONE__
+

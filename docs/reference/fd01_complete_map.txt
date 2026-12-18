@@ -1,0 +1,205 @@
+=== COMPLETE FD01 BIT/BYTE MAP FROM AbstractDefaultConfig$DefaultImpls & ConfigUtils ===
+
+Byte  3 (0x03): Lv1=D1 Lv2=D1 Lv3s=D1 Lv3L=D1 Lv4L=D1
+  [WHOLE BYTE] AbstractDefaultConfig$DefaultImpls.getCustomKeyNavigationMode ()
+
+Byte  4 (0x04): Lv1=AB Lv2=AB Lv3s=AB Lv3L=AB Lv4L=A7 [DIFF Lv3<->Lv4]
+  bit 2 (0x04): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 3 (0x08): [11110] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+
+Byte  5 (0x05): Lv1=0B Lv2=0B Lv3s=0B Lv3L=3B Lv4L=3B [DIFF Lv1..Lv4]
+  bit 4 (0x10): [00011] (18..22) AbstractDefaultConfig$DefaultImpls.getIACC <-- trim diff
+  bit 5 (0x20): [00011] (18..22) AbstractDefaultConfig$DefaultImpls.getIACC <-- trim diff
+  bit 6 (0x40): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getIACC
+  bit 7 (0x80): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getIACC
+
+Byte  6 (0x06): Lv1=06 Lv2=0B Lv3s=8B Lv3L=8B Lv4L=BF [DIFF Lv3<->Lv4]
+  bit 0 (0x01): [01111] (18..22) (unmapped in VehicleSetting) <-- trim diff
+  bit 2 (0x04): [10001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 3 (0x08): [01111] (18..22) (unmapped in VehicleSetting) <-- trim diff
+  bit 4 (0x10): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 5 (0x20): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 7 (0x80): [00111] (18..22) (unmapped in VehicleSetting) <-- trim diff
+
+Byte  7 (0x07): Lv1=80 Lv2=93 Lv3s=93 Lv3L=93 Lv4L=9C [DIFF Lv3<->Lv4]
+  bit 0 (0x01): [01110] (18..22) AbstractDefaultConfig$DefaultImpls.getUrgencyRecorded, AbstractDefaultConfig$DefaultImpls.isInnerDVR <== Lv3->Lv4!
+  bit 1 (0x02): [01110] (18..22) AbstractDefaultConfig$DefaultImpls.getUrgencyRecorded, AbstractDefaultConfig$DefaultImpls.isInnerDVR <== Lv3->Lv4!
+  bit 2 (0x04): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getUrgencyRecorded, AbstractDefaultConfig$DefaultImpls.isInnerDVR <== Lv3->Lv4!
+  bit 3 (0x08): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 4 (0x10): [01111] (18..22) (unmapped in VehicleSetting) <-- trim diff
+
+Byte  8 (0x08): Lv1=41 Lv2=41 Lv3s=41 Lv3L=41 Lv4L=43 [DIFF Lv3<->Lv4]
+  bit 1 (0x02): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+
+Byte 23 (0x17): Lv1=00 Lv2=80 Lv3s=80 Lv3L=80 Lv4L=80 [DIFF Lv1..Lv4]
+  bit 7 (0x80): [01111] (18..22) ConfigUtils.getSentinelMode <-- trim diff
+
+Byte 24 (0x18): Lv1=00 Lv2=00 Lv3s=00 Lv3L=00 Lv4L=22 [DIFF Lv3<->Lv4]
+  bit 1 (0x02): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 5 (0x20): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+
+Byte 29 (0x1D): Lv1=03 Lv2=33 Lv3s=33 Lv3L=33 Lv4L=23 [DIFF Lv3<->Lv4]
+  bit 4 (0x10): [01110] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 5 (0x20): [01111] (18..22) (unmapped in VehicleSetting) <-- trim diff
+
+Byte 30 (0x1E): Lv1=01 Lv2=91 Lv3s=91 Lv3L=91 Lv4L=11 [DIFF Lv3<->Lv4]
+  bit 4 (0x10): [01111] (18..22) (unmapped in VehicleSetting) <-- trim diff
+  bit 5 (0x20): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getEvsLDW
+  bit 7 (0x80): [01110] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+
+Byte 31 (0x1F): Lv1=02 Lv2=02 Lv3s=02 Lv3L=02 Lv4L=B3 [DIFF Lv3<->Lv4]
+  bit 0 (0x01): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 4 (0x10): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 5 (0x20): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 7 (0x80): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+
+Byte 32 (0x20): Lv1=03 Lv2=43 Lv3s=43 Lv3L=43 Lv4L=43 [DIFF Lv1..Lv4]
+  bit 6 (0x40): [01111] (18..22) (unmapped in VehicleSetting) <-- trim diff
+
+Byte 33 (0x21): Lv1=00 Lv2=C0 Lv3s=00 Lv3L=C0 Lv4L=C0 [DIFF Lv1..Lv4]
+  bit 6 (0x40): [01011] (18..22) AbstractDefaultConfig$DefaultImpls.getDischarge <-- trim diff
+  bit 7 (0x80): [01011] (18..22) AbstractDefaultConfig$DefaultImpls.getLowBatteryStartEngine <-- trim diff
+
+Byte 35 (0x23): Lv1=00 Lv2=00 Lv3s=00 Lv3L=00 Lv4L=00
+  bit 0 (0x01): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleHUD
+  bit 1 (0x02): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getHUDAutoAdjust
+  bit 2 (0x04): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getHUDDisplayModeClassic
+  bit 3 (0x08): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getHUDDisplayModeActive
+  bit 4 (0x10): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getHUDDisplayModeSport
+  bit 5 (0x20): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getHUDDisplayModeSnow
+  bit 6 (0x40): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getHUDDisplayModeMinimal
+
+Byte 36 (0x24): Lv1=00 Lv2=04 Lv3s=04 Lv3L=0C Lv4L=0C [DIFF Lv1..Lv4]
+  bit 2 (0x04): [01111] (18..22) (unmapped in VehicleSetting) <-- trim diff
+  bit 3 (0x08): [00011] (18..22) AbstractDefaultConfig$DefaultImpls.getInstrumentEnergyWay <-- trim diff
+
+Byte 38 (0x26): Lv1=00 Lv2=00 Lv3s=00 Lv3L=00 Lv4L=03 [DIFF Lv3<->Lv4]
+  bit 0 (0x01): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 1 (0x02): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+
+Byte 39 (0x27): Lv1=00 Lv2=00 Lv3s=00 Lv3L=00 Lv4L=00
+  bit 0 (0x01): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getAutoHold
+
+Byte 40 (0x28): Lv1=A0 Lv2=A0 Lv3s=A0 Lv3L=A0 Lv4L=20 [DIFF Lv3<->Lv4]
+  bit 7 (0x80): [11110] (18..22) AbstractDefaultConfig$DefaultImpls.getParkingInOut <== Lv3->Lv4!
+
+Byte 42 (0x2A): Lv1=70 Lv2=70 Lv3s=73 Lv3L=73 Lv4L=73 [DIFF Lv1..Lv4]
+  bit 0 (0x01): [00111] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleBody, AbstractDefaultConfig$DefaultImpls.getSunroof <-- trim diff
+  bit 1 (0x02): [00111] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleBody, AbstractDefaultConfig$DefaultImpls.getSunshade <-- trim diff
+  bit 2 (0x04): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getLightHeight, AbstractDefaultConfig$DefaultImpls.getModuleLight(calls=.getAutoLight:()Z)
+  bit 4 (0x10): [11111] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleDrive(calls=.getLaunchControl:()Z,.getDriveMode:()Z,.getAutoHold:()Z,.getDriveMemory:()Z), AbstractDefaultConfig$DefaultImpls.getPowerSteering(calls=.getPhevDriveConfig:()I,.getDriveModeLinkEPS:()Z)
+  bit 5 (0x20): [11111] (18..22) AbstractDefaultConfig$DefaultImpls.getHDC, AbstractDefaultConfig$DefaultImpls.getModuleDrive(calls=.getLaunchControl:()Z,.getDriveMode:()Z,.getAutoHold:()Z,.getDriveMemory:()Z)
+  bit 6 (0x40): [11111] (18..22) AbstractDefaultConfig$DefaultImpls.getESC, AbstractDefaultConfig$DefaultImpls.getModuleDrive(calls=.getLaunchControl:()Z,.getDriveMode:()Z,.getAutoHold:()Z,.getDriveMemory:()Z), AbstractDefaultConfig$DefaultImpls.getModuleDrive(calls=.getLaunchControl:()Z,.getDriveMode:()Z,.getAutoHold:()Z,.getDriveMemory:()Z)
+  bit 7 (0x80): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleDrive(calls=.getLaunchControl:()Z,.getDriveMode:()Z,.getAutoHold:()Z,.getDriveMemory:()Z), AbstractDefaultConfig$DefaultImpls.getStartStop
+
+Byte 43 (0x2B): Lv1=00 Lv2=0D Lv3s=8D Lv3L=8D Lv4L=ED [DIFF Lv3<->Lv4]
+  bit 0 (0x01): [01111] (18..22) AbstractDefaultConfig$DefaultImpls.getATMOLight <-- trim diff
+  bit 2 (0x04): [01111] (18..22) AbstractDefaultConfig$DefaultImpls.getATMOColor, AbstractDefaultConfig$DefaultImpls.getModuleLight(calls=.getAutoLight:()Z), AbstractDefaultConfig$DefaultImpls.getModuleLight(calls=.getAutoLight:()Z), AbstractDefaultConfig$DefaultImpls.getRhythmLightBreath, AbstractDefaultConfig$DefaultImpls.getRhythmLightWelcome, AbstractDefaultConfig$DefaultImpls.getRhythmLightWithDrive, AbstractDefaultConfig$DefaultImpls.getRhythmLightWithTTS <-- trim diff
+  bit 3 (0x08): [01111] (18..22) AbstractDefaultConfig$DefaultImpls.getATMOMusicRhythm, AbstractDefaultConfig$DefaultImpls.getModuleLight(calls=.getAutoLight:()Z) <-- trim diff
+  bit 4 (0x10): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getATMOAutoAdjustWithDriving, AbstractDefaultConfig$DefaultImpls.getModuleLight(calls=.getAutoLight:()Z)
+  bit 5 (0x20): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getEasyEntryOn, AbstractDefaultConfig$DefaultImpls.getModuleBody <== Lv3->Lv4!
+  bit 6 (0x40): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getMirrorReversingAss(Loc=Body calls=)V), AbstractDefaultConfig$DefaultImpls.getModuleBody <== Lv3->Lv4!
+  bit 7 (0x80): [00111] (18..22) AbstractDefaultConfig$DefaultImpls.getMirrorAutoFold(Loc=Body calls=)V), AbstractDefaultConfig$DefaultImpls.getModuleBody <-- trim diff
+
+Byte 44 (0x2C): Lv1=3C Lv2=3C Lv3s=3C Lv3L=3C Lv4L=3C
+  bit 0 (0x01): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleBody, AbstractDefaultConfig$DefaultImpls.getRearWiperAssist
+  bit 1 (0x02): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleBody, AbstractDefaultConfig$DefaultImpls.getRearBeltWarningOn
+  bit 2 (0x04): [11111] (18..22) AbstractDefaultConfig$DefaultImpls.getLockAutoCloseWindow, AbstractDefaultConfig$DefaultImpls.getModuleBody
+  bit 3 (0x08): [11111] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleBody, AbstractDefaultConfig$DefaultImpls.getUnlockDoorMode
+  bit 4 (0x10): [11111] (18..22) AbstractDefaultConfig$DefaultImpls.getDrivingAutoLock, AbstractDefaultConfig$DefaultImpls.getModuleBody
+  bit 5 (0x20): [11111] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleBody, AbstractDefaultConfig$DefaultImpls.getParkingAutoUnlock
+  bit 6 (0x40): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getFarewellLock
+  bit 7 (0x80): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleBody, AbstractDefaultConfig$DefaultImpls.getModuleBody, AbstractDefaultConfig$DefaultImpls.getWelcomeUnlock
+
+Byte 45 (0x2D): Lv1=4E Lv2=4E Lv3s=4F Lv3L=6F Lv4L=6F [DIFF Lv1..Lv4]
+  bit 0 (0x01): [00111] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleBody, AbstractDefaultConfig$DefaultImpls.getSmartTrunkUnlock <-- trim diff
+  bit 1 (0x02): [11111] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleLight(calls=.getAutoLight:()Z), AbstractDefaultConfig$DefaultImpls.getMusicLight
+  bit 2 (0x04): [11111] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleLight(calls=.getAutoLight:()Z), AbstractDefaultConfig$DefaultImpls.getMusicLightCustom
+  bit 5 (0x20): [00011] (18..22) AbstractDefaultConfig$DefaultImpls.getHighBeamLight, AbstractDefaultConfig$DefaultImpls.getModuleLight(calls=.getAutoLight:()Z) <-- trim diff
+  bit 6 (0x40): [11111] (18..22) AbstractDefaultConfig$DefaultImpls.getFollowLight, AbstractDefaultConfig$DefaultImpls.getModuleLight(calls=.getAutoLight:()Z)
+
+Byte 46 (0x2E): Lv1=01 Lv2=45 Lv3s=45 Lv3L=45 Lv4L=45 [DIFF Lv1..Lv4]
+  bit 0 (0x01): [11111] (18..22) AbstractDefaultConfig$DefaultImpls.getDoorLight, AbstractDefaultConfig$DefaultImpls.getModuleLight(calls=.getAutoLight:()Z)
+  bit 2 (0x04): [01111] (18..22) AbstractDefaultConfig$DefaultImpls.getCustomKeyPhoto <-- trim diff
+  bit 3 (0x08): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleParkingSupport, AbstractDefaultConfig$DefaultImpls.getSideSoundWarn, ConfigUtils.getModuleParkingSupport(calls=.getParkingInOut:()Z)
+  bit 4 (0x10): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleParkingSupport, AbstractDefaultConfig$DefaultImpls.getParkDriveDistance, ConfigUtils.getModuleParkingSupport(calls=.getParkingInOut:()Z)
+  bit 5 (0x20): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleParkingSupport, AbstractDefaultConfig$DefaultImpls.getParkSafeDistance, ConfigUtils.getModuleParkingSupport(calls=.getParkingInOut:()Z)
+  bit 6 (0x40): [01111] (18..22) (unmapped in VehicleSetting) <-- trim diff
+  bit 7 (0x80): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getFrontRadar, AbstractDefaultConfig$DefaultImpls.getModuleParkingSupport, ConfigUtils.getModuleParkingSupport(calls=.getParkingInOut:()Z)
+
+Byte 47 (0x2F): Lv1=00 Lv2=00 Lv3s=00 Lv3L=07 Lv4L=DF [DIFF Lv3<->Lv4]
+  bit 0 (0x01): [00011] (18..22) AbstractDefaultConfig$DefaultImpls.getIACC <-- trim diff
+  bit 1 (0x02): [00011] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleSafetySupport, AbstractDefaultConfig$DefaultImpls.getPreCollisionWarning, ConfigUtils.getModuleSafetySupport <-- trim diff
+  bit 2 (0x04): [00011] (18..22) AbstractDefaultConfig$DefaultImpls.getEmergencyBrake, AbstractDefaultConfig$DefaultImpls.getModuleSafetySupport, ConfigUtils.getModuleSafetySupport <-- trim diff
+  bit 3 (0x08): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getEmergencyBrake, AbstractDefaultConfig$DefaultImpls.getModuleSafetySupport, ConfigUtils.getModuleSafetySupport <== Lv3->Lv4!
+  bit 4 (0x10): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleSafetySupport, AbstractDefaultConfig$DefaultImpls.getParallelAuxiliary, ConfigUtils.getModuleSafetySupport <== Lv3->Lv4!
+  bit 5 (0x20): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getBlindAreaDetection, AbstractDefaultConfig$DefaultImpls.getModuleSafetySupport, ConfigUtils.getModuleSafetySupport
+  bit 6 (0x40): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getBackCrossWarning(Loc=ParkingSupport calls=)V), ConfigUtils.getModuleSafetySupport <== Lv3->Lv4!
+  bit 7 (0x80): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleSafetySupport, AbstractDefaultConfig$DefaultImpls.getRearEndWarning, ConfigUtils.getModuleSafetySupport <== Lv3->Lv4!
+
+Byte 48 (0x30): Lv1=00 Lv2=00 Lv3s=00 Lv3L=DC Lv4L=DF [DIFF Lv3<->Lv4]
+  bit 0 (0x01): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getDoorOpeningWarning, AbstractDefaultConfig$DefaultImpls.getModuleSafetySupport, ConfigUtils.getModuleSafetySupport <== Lv3->Lv4!
+  bit 1 (0x02): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getDoorVoiceOpeningWarning <== Lv3->Lv4!
+  bit 2 (0x04): [00011] (18..22) AbstractDefaultConfig$DefaultImpls.getLasMode, AbstractDefaultConfig$DefaultImpls.getModuleLaneSupport(calls=.getEvsLDW:()Z) <-- trim diff
+  bit 3 (0x08): [00011] (18..22) AbstractDefaultConfig$DefaultImpls.getLasWaringMode, AbstractDefaultConfig$DefaultImpls.getModuleLaneSupport(calls=.getEvsLDW:()Z) <-- trim diff
+  bit 4 (0x10): [00011] (18..22) (unmapped in VehicleSetting) <-- trim diff
+  bit 5 (0x20): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getAutoSpeedLimit, AbstractDefaultConfig$DefaultImpls.getModuleLaneSupport(calls=.getEvsLDW:()Z)
+  bit 6 (0x40): [00011] (18..22) (unmapped in VehicleSetting) <-- trim diff
+  bit 7 (0x80): [00011] (18..22) AbstractDefaultConfig$DefaultImpls.getSpeedingWarningDeviation <-- trim diff
+
+Byte 49 (0x31): Lv1=10 Lv2=10 Lv3s=10 Lv3L=11 Lv4L=FF [DIFF Lv3<->Lv4]
+  bit 0 (0x01): [00011] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleLaneSupport(calls=.getEvsLDW:()Z), AbstractDefaultConfig$DefaultImpls.getSpeedingWarning <-- trim diff
+  bit 1 (0x02): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleBody, AbstractDefaultConfig$DefaultImpls.getWirelessCharging <== Lv3->Lv4!
+  bit 2 (0x04): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 3 (0x08): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getCamera, AbstractDefaultConfig$DefaultImpls.getModuleBody <== Lv3->Lv4!
+  bit 5 (0x20): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 6 (0x40): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getFaceRecognition <== Lv3->Lv4!
+  bit 7 (0x80): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getFatigueMonitoring <== Lv3->Lv4!
+
+Byte 50 (0x32): Lv1=00 Lv2=00 Lv3s=80 Lv3L=80 Lv4L=FE [DIFF Lv3<->Lv4]
+  bit 0 (0x01): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getRoadExitDistractionAlert
+  bit 1 (0x02): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getCallDetection <== Lv3->Lv4!
+  bit 2 (0x04): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getSmokingDetection <== Lv3->Lv4!
+  bit 3 (0x08): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getSightOnScreen <== Lv3->Lv4!
+  bit 4 (0x10): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 5 (0x20): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 6 (0x40): [00001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 7 (0x80): [00111] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleBody, AbstractDefaultConfig$DefaultImpls.getRainAutoCloseSunroof <-- trim diff
+
+Byte 51 (0x33): Lv1=02 Lv2=02 Lv3s=02 Lv3L=02 Lv4L=02
+  bit 0 (0x01): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getLaunchControl
+  bit 1 (0x02): [11111] (18..22) AbstractDefaultConfig$DefaultImpls.getDriveMemory(calls=.getPhevDriveConfig:()I)
+
+Byte 54 (0x36): Lv1=FF Lv2=FF Lv3s=FF Lv3L=FF Lv4L=FF
+  bit 3 (0x08): [11111] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleMaterSound
+  bit 4 (0x10): [11111] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleMaterSound
+
+Byte 57 (0x39): Lv1=03 Lv2=03 Lv3s=03 Lv3L=03 Lv4L=83 [DIFF Lv3<->Lv4]
+  bit 4 (0x10): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getFrontLateralBrake, AbstractDefaultConfig$DefaultImpls.getModuleSafetySupport, ConfigUtils.getModuleSafetySupport
+  bit 5 (0x20): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleSafetySupport, AbstractDefaultConfig$DefaultImpls.getRCTB, ConfigUtils.getModuleSafetySupport
+  bit 6 (0x40): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleLaneSupport(calls=.getEvsLDW:()Z), AbstractDefaultConfig$DefaultImpls.getTrafficLight
+  bit 7 (0x80): [00001] (18..22) AbstractDefaultConfig$DefaultImpls.getLaneKeeping, AbstractDefaultConfig$DefaultImpls.getModuleSafetySupport, ConfigUtils.getModuleSafetySupport <== Lv3->Lv4!
+
+Byte 58 (0x3A): Lv1=70 Lv2=70 Lv3s=70 Lv3L=70 Lv4L=70
+  bit 0 (0x01): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleLaneSupport(calls=.getEvsLDW:()Z), AbstractDefaultConfig$DefaultImpls.getUDLC
+  bit 1 (0x02): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getHWA, AbstractDefaultConfig$DefaultImpls.getModuleLaneSupport(calls=.getEvsLDW:()Z)
+  bit 2 (0x04): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleLaneSupport(calls=.getEvsLDW:()Z), AbstractDefaultConfig$DefaultImpls.getTJP
+  bit 3 (0x08): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getLateralBrakeWarning, AbstractDefaultConfig$DefaultImpls.getModuleSafetySupport, ConfigUtils.getModuleSafetySupport
+
+Byte 59 (0x3B): Lv1=82 Lv2=82 Lv3s=82 Lv3L=82 Lv4L=82
+  bit 0 (0x01): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getModuleLight(calls=.getAutoLight:()Z), AbstractDefaultConfig$DefaultImpls.getWelcomeLight
+  bit 3 (0x08): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getDriveModeLinkEPS, AbstractDefaultConfig$DefaultImpls.getModuleDrive(calls=.getLaunchControl:()Z,.getDriveMode:()Z,.getAutoHold:()Z,.getDriveMemory:()Z)
+  bit 4 (0x10): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getIRLC, AbstractDefaultConfig$DefaultImpls.getModuleLaneSupport(calls=.getEvsLDW:()Z)
+  bit 5 (0x20): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getLineChangeMode, AbstractDefaultConfig$DefaultImpls.getModuleLaneSupport(calls=.getEvsLDW:()Z)
+  bit 7 (0x80): [11111] (18..22) AbstractDefaultConfig$DefaultImpls.getVSAP(calls=.getPhevDriveConfig:()I)
+
+Byte 60 (0x3C): Lv1=00 Lv2=00 Lv3s=00 Lv3L=00 Lv4L=00
+  bit 0 (0x01): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getDriveModeNormal
+  bit 1 (0x02): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getDriveModeEco
+  bit 2 (0x04): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getDriveModeSport
+  bit 3 (0x08): [00000] (18..22) AbstractDefaultConfig$DefaultImpls.getDriveModeSnow
+
+Byte 63 (0x3F): Lv1=12 Lv2=13 Lv3s=14 Lv3L=15 Lv4L=16 [DIFF Lv3<->Lv4]
+  bit 0 (0x01): [01010] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 1 (0x02): [11001] (18..22) (unmapped in VehicleSetting) <== Lv3->Lv4!
+  bit 2 (0x04): [00111] (18..22) (unmapped in VehicleSetting) <-- trim diff
